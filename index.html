@@ -216,8 +216,30 @@ body.sub #home,body:has(.view:target) #home{display:none}
 </section>
 
 <section class="wrap groups" aria-labelledby="t-groups">
-<h2 id="t-groups">Działy</h2>
-<div class="ggrid">
+<div class="ghead"><h2 id="t-groups">Działy</h2><div class="segs gview" role="group" aria-label="Układ działów"><button type="button" data-gv="zaj" aria-pressed="true">Według zajęć</button><button type="button" data-gv="tem" aria-pressed="false">Według tematu</button></div></div>
+<div class="zgrid" id="zgrid">
+<article class="zaj"><header class="zh"><span class="zn">1</span><span class="zt"><b>Zajęcia 1</b><small>sobota 14 listopada</small></span></header><p class="zsum">Zasady, aseptyka, ocena pacjenta (ABCDE, SAMPLE, AVPU i GCS), pomiary i elektrody EKG.</p><nav>
+<a class="row" href="#zasady"><svg class="ico"><use href="#i-zasady"/></svg><span><b>Zasady i zaliczenie</b><small>6 pytań przy każdej procedurze, co przerywa egzamin</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#aseptyka"><svg class="ico"><use href="#i-aseptyka"/></svg><span><b>Aseptyka</b><small>Definicje, 5 momentów, sprzęt i rękawice jałowe</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#abcde"><svg class="ico"><use href="#i-abcde"/></svg><span><b>ABCDE</b><small>Badanie od tego, co zabija najszybciej</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#sample"><svg class="ico"><use href="#i-sample"/></svg><span><b>SAMPLE</b><small>Wywiad w sześciu literach</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#gcs"><svg class="ico"><use href="#i-gcs"/></svg><span><b>AVPU i GCS</b><small>Skala GCS, AVPU, intubowany pacjent · przypadki na zajęciach 2</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#normy"><svg class="ico"><use href="#i-normy"/></svg><span><b>Parametry i pomiary</b><small>Tętno, oddech, BP, SpO₂, glikemia, RTS</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#ekg" data-jump="#ekg [data-z~=&quot;1&quot;]"><svg class="ico"><use href="#i-ekg"/></svg><span><b>EKG: elektrody</b><small>Rozmieszczenie 10 elektrod i kolory · z tego była wejściówka na zajęciach 2</small></span><i class="ok">✓ powtórzone</i></a>
+</nav><a class="btn zq" id="zq1" href="#quiz" data-qf="z1">Fiszki z zajęć 1 →</a></article>
+<article class="zaj"><header class="zh"><span class="zn">2</span><span class="zt"><b>Zajęcia 2</b><small>niedziela 15 listopada</small></span></header><p class="zsum">Ciąg dalszy GCS i EKG, kapnografia, pozycje, tlen, BVM, leki, iniekcje i dostępy naczyniowe.</p><nav>
+<a class="row" href="#gcs" data-jump="#gcs [data-z~=&quot;2&quot;]"><svg class="ico"><use href="#i-gcs"/></svg><span><b>GCS: przypadki i pułapki</b><small>V4 czy V3, przypadki do policzenia, GCS w kontekście</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#ekg"><svg class="ico"><use href="#i-ekg"/></svg><span><b>EKG: zapis i załamki</b><small>P-QRS-T na wykresie, de- i repolaryzacja, tętno z zapisu</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#kapno"><svg class="ico"><use href="#i-kapno"/></svg><span><b>Kapnografia</b><small>EtCO₂ i kształty krzywej</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#pozycje"><svg class="ico"><use href="#i-pozycje"/></svg><span><b>Pozycje i transfer</b><small>Kto siedzi, kto leży, bezpieczny transfer</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#tlen"><svg class="ico"><use href="#i-tlen"/></svg><span><b>Tlenoterapia</b><small>Urządzenia, przepływy, cel SpO₂</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#bvm"><svg class="ico"><use href="#i-bvm"/></svg><span><b>Wentylacja BVM</b><small>Esmarch, montaż zestawu, chwyt C-E</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#leki"><svg class="ico"><use href="#i-leki"/></svg><span><b>Leki i dawki</b><small>Kontrola, wzór, liczenie adrenaliny</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#iniekcje"><svg class="ico"><use href="#i-iniekcje"/></svg><span><b>Iniekcje</b><small>ID, SC, IM: kąty i miejsca</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#dostepy"><svg class="ico"><use href="#i-dostepy"/></svg><span><b>Dostępy naczyniowe</b><small>Wenflony, IV, EJV, IO, płyny</small></span><i class="ok">✓ powtórzone</i></a>
+</nav><a class="btn zq" id="zq2" href="#quiz" data-qf="z2">Fiszki z zajęć 2 →</a></article>
+</div>
+<div class="ggrid" id="ggrid" hidden>
 <article class="grp g-ocena"><h3>Ocena pacjenta</h3><nav>
 <a class="row" href="#sample"><svg class="ico"><use href="#i-sample"/></svg><span><b>SAMPLE</b><small>Wywiad w sześciu literach</small></span><i class="ok">✓ powtórzone</i></a>
 <a class="row" href="#gcs"><svg class="ico"><use href="#i-gcs"/></svg><span><b>AVPU i GCS</b><small>Kalkulator GCS, pułapki, przypadki</small></span><i class="ok">✓ powtórzone</i></a>
@@ -1702,6 +1724,26 @@ input[type=text]:focus,input[type=search]:focus,select:focus{border-color:var(--
 .qband:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 #000}
 .btn:hover,.segs button:hover,.opt:hover,.vfoot a.nav:hover,.secnav .home:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--lava)}
 }
+/* grouping by class day (zajęcia) */
+.ghead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-bottom:14px}
+.groups .ghead>h2{margin:0}
+.zgrid[hidden],.ggrid[hidden]{display:none}
+.zgrid{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+@media(max-width:860px){.zgrid{grid-template-columns:minmax(0,1fr)}}
+.zaj{background:var(--slab);border:3px solid var(--edge);box-shadow:6px 6px 0 var(--sh);display:flex;flex-direction:column}
+.zh{display:flex;align-items:center;gap:14px;padding:12px 14px;background:var(--sky);color:var(--onsky);border-bottom:3px solid var(--onsky)}
+.zn{display:grid;place-items:center;width:52px;height:52px;flex:none;background:var(--onsky);color:var(--ember);font:700 30px/1 Oswald,"Arial Narrow",sans-serif;box-shadow:3px 3px 0 #9a3508}
+.zt b{display:block;font:600 26px/1.05 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.zt small{display:block;font-size:14px;font-weight:600;margin-top:3px}
+.zsum{margin:12px 14px 4px;color:var(--mute);font-size:15px;line-height:1.45}
+.zaj nav{display:flex;flex-direction:column;gap:6px;padding:8px 12px 12px}
+.zaj .row{flex:none}
+.zq{margin:0 12px 14px;align-self:flex-start}
+.kick{display:inline-block;margin-bottom:10px;padding:3px 9px;background:var(--onsky);color:var(--ember);font:600 13px/1.35 Oswald,"Arial Narrow",sans-serif;letter-spacing:.07em;text-transform:uppercase}
+.zp{display:inline-block;margin-bottom:8px;padding:2px 7px;border:2px solid var(--ember);color:var(--ember);font:600 12px/1.35 Oswald,"Arial Narrow",sans-serif;letter-spacing:.07em;text-transform:uppercase}
+.zp.b{background:var(--lava);border-color:var(--lava);color:var(--onsky)}
+.zp.ab{border-color:var(--edge);color:var(--ink)}
+[data-z]{scroll-margin-top:84px}
 </style>
 <div class="tt" id="tt" role="tooltip" hidden><span class="tt-k" id="tt-k"></span><b id="tt-n"></b><p id="tt-o"></p><a href="#slowniczek" id="tt-a">Zobacz w słowniczku →</a></div>
 <script>
@@ -1987,7 +2029,7 @@ function paintDone(){
   for(const [id] of SECS){
     if(id==='quiz'||id==='slowniczek') continue;
     const on=!!done[id]; if(on) n++;
-    const row=$(`.row[href="#${id}"]`); if(row) row.classList.toggle('done',on);
+    $$(`.row[href="#${id}"]`).forEach(r=>r.classList.toggle('done',on));
     const b=$(`[data-done="${id}"]`); if(b){b.setAttribute('aria-pressed',String(on));b.textContent=on?'✓ Powtórzone':'Oznacz jako powtórzone';}
   }
   $('#prog').textContent=`Powtórzone działy: ${n} z 14`;
@@ -1995,6 +2037,7 @@ function paintDone(){
 
 /* routing on #name */
 const views=$$('.view');
+let jumpSel=null;
 function route(){
   ttHide();
   const id=decodeURIComponent(location.hash.slice(1));
@@ -2007,6 +2050,7 @@ function route(){
     const c=$('#chips a[aria-current=page]'), ch=$('#chips');
     if(c) ch.scrollLeft+=c.getBoundingClientRect().left-ch.getBoundingClientRect().left-ch.clientWidth/2+c.clientWidth/2;
     document.title=NAME[id]+' · PCM';
+    if(jumpSel){const el=$(jumpSel); jumpSel=null; if(el) requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));}
     if(id==='slowniczek'){
       slRender();
       if(slPend!==null){
@@ -2365,10 +2409,15 @@ const QA=[
 ['zasady','Co przerywa egzamin praktyczny?','Kontakt sterylnego sprzętu z otoczeniem, nawet odłożenie na tacę. Powietrze w drenie to błąd krytyczny.'],
 ['zasady','Czy wiedza o intubacji uprawnia cię do intubacji pacjenta bez NZK?','Nie: wiedza nie oznacza uprawnienia.']
 ];
+/* which class (zajęcia) each section and flashcard comes from */
+const SZ={zasady:'1',aseptyka:'1',sample:'1',abcde:'1',normy:'1',gcs:'1 2',ekg:'1 2',kapno:'2',pozycje:'2',tlen:'2',bvm:'2',leki:'2',iniekcje:'2',dostepy:'2'};
+const QZ2=['Czym różni się V4','Pijany, bez urazu','Czym różni się elektroda','Co oznaczają załamek','Przesuw 25','Co oznacza cecha','Między załamkami R','Czym jest odstęp PQ','Dlaczego RL'];
+const zOf=q=>SZ[q[0]]==='1 2'?(QZ2.some(p=>q[1].startsWith(p))?'2':'1'):SZ[q[0]];
+const nZ1=QA.filter(q=>zOf(q)==='1').length, nZ2=QA.filter(q=>zOf(q)==='2').length;
 const qf=$('#q-filter'), qa=$('#q-a'), qShow=$('#q-show'), qYes=$('#q-yes'), qNo=$('#q-no');
 const nMust=QA.filter(q=>q[3]).length;
 const nGl=GL.filter(g=>g.t.length).length;
-qf.innerHTML=`<option value="must">Pewniaki (${nMust})</option><option value="all">Wszystkie działy (${QA.length})</option><option value="gloss">Pojęcia ze słowniczka (${nGl})</option>`+SECS.filter(s=>s[0]!=='quiz'&&s[0]!=='slowniczek').map(([id,n])=>`<option value="${id}">${n} (${QA.filter(q=>q[0]===id).length})</option>`).join('');
+qf.innerHTML=`<option value="must">Pewniaki (${nMust})</option><option value="all">Wszystkie działy (${QA.length})</option><option value="z1">Zajęcia 1 · 14.11 (${nZ1})</option><option value="z2">Zajęcia 2 · 15.11 (${nZ2})</option><option value="gloss">Pojęcia ze słowniczka (${nGl})</option>`+SECS.filter(s=>s[0]!=='quiz'&&s[0]!=='slowniczek').map(([id,n])=>`<option value="${id}">${n} (${QA.filter(q=>q[0]===id).length})</option>`).join('');
 let deck=[], known=0, total=0;
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function showCard(){
@@ -2387,7 +2436,7 @@ function showCard(){
 }
 function setDeck(f){
   qf.value=f;
-  deck=shuffle(f==='gloss'?GL.filter(g=>g.t.length).map(g=>[g.s,`Co oznacza: ${g.n}?`,g.o]):QA.filter(q=>f==='all'||(f==='must'?q[3]:q[0]===f)));
+  deck=shuffle(f==='gloss'?GL.filter(g=>g.t.length).map(g=>[g.s,`Co oznacza: ${g.n}?`,g.o]):QA.filter(q=>f==='all'||(f==='must'?q[3]:f==='z1'?zOf(q)==='1':f==='z2'?zOf(q)==='2':q[0]===f)));
   total=deck.length;known=0;showCard();
 }
 qShow.addEventListener('click',()=>{qa.hidden=false;qShow.hidden=true;qYes.hidden=false;qNo.hidden=false;qYes.focus();});
@@ -2427,6 +2476,22 @@ function slRender(){
 $('#sl-f').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; slF=b.dataset.f; slRender();});
 $('#sl-q').addEventListener('input',e=>{slQ=e.target.value; slRender();});
 
+/* class labels: section kicker, panel tags in sections taught on both days, home layout switch */
+const ZL={'1':'Zajęcia 1 · sobota 14.11','2':'Zajęcia 2 · niedziela 15.11','1 2':'Zajęcia 1 i 2'}, ZC={'1':'a','2':'b','1 2':'ab'};
+for(const v of views){const w=v.querySelector('.vhead .wrap'), z=SZ[v.id]; const h=w&&w.querySelector('h1,h2'); if(h&&z) h.insertAdjacentHTML('beforebegin',`<span class="kick">${ZL[z]}</span>`);}
+const ZP={gcs:[['Policz GCS','1'],['AVPU','1'],['Najczęstszy błąd','2'],['GCS zawsze','1 2'],['Przypadki','2']],
+  ekg:[['Zapis EKG','2'],['Depolaryzacja','2'],['Elektroda to nie','2'],['Co widać','2'],['Rozmieszczenie elektrod','1'],['Elektrody kończynowe','1 2'],['Tętno z zapisu','2'],['Rejestracja w praktyce','1 2']]};
+for(const [sid,list] of Object.entries(ZP)) for(const p of $$(`#${sid} .panel`)){
+  const h=p.querySelector('h3'); if(!h) continue;
+  const m=list.find(([k])=>h.textContent.trim().startsWith(k));
+  if(m){p.dataset.z=m[1]; h.insertAdjacentHTML('beforebegin',`<span class="zp ${ZC[m[1]]}">${m[1]==='1 2'?'Zajęcia 1 i 2':'Zajęcia '+m[1]}</span>`);}
+}
+$('#zq1').textContent=`Fiszki z zajęć 1 (${nZ1}) →`; $('#zq2').textContent=`Fiszki z zajęć 2 (${nZ2}) →`;
+const GV=$$('[data-gv]');
+function setGV(m){GV.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gv===m))); $('#zgrid').hidden=m!=='zaj'; $('#ggrid').hidden=m==='zaj'; try{localStorage.setItem('pr-gv',m);}catch(e){}}
+let gv='zaj'; try{gv=localStorage.getItem('pr-gv')==='tem'?'tem':'zaj';}catch(e){}
+GV.forEach(b=>b.addEventListener('click',()=>setGV(b.dataset.gv))); setGV(gv);
+
 /* section badges */
 const BADGE={sample:'i-sample',gcs:'i-gcs',abcde:'i-abcde',ekg:'i-ekg',kapno:'i-kapno',normy:'i-normy',tlen:'i-tlen',bvm:'i-bvm',leki:'i-leki',iniekcje:'i-iniekcje',dostepy:'i-dostepy',pozycje:'i-pozycje',aseptyka:'i-aseptyka',zasady:'i-zasady',slowniczek:'i-slow',quiz:'i-quiz'};
 for(const v of views){const w=v.querySelector('.vhead .wrap'); if(w&&BADGE[v.id]) w.insertAdjacentHTML('afterbegin',`<span class="badge" aria-hidden="true"><svg><use href="#${BADGE[v.id]}"/></svg></span>`);}
@@ -2439,6 +2504,8 @@ $('#slband-n').textContent=`${GL.length} pojęć fachowych z definicjami, z wysz
 document.addEventListener('click',e=>{
   const d=e.target.closest('[data-done]');
   if(d){const id=d.dataset.done;done[id]=!done[id];saveDone();paintDone();}
+  const jp=e.target.closest('[data-jump]');
+  if(jp) jumpSel=jp.dataset.jump;
   const q=e.target.closest('[data-qf]');
   if(q) setDeck(q.dataset.qf);
   const sf=e.target.closest('[data-sf]');
