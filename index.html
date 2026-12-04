@@ -3,7 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Powtórka z procedur</title>
+<meta name="application-name" content="PCM">
+<meta name="apple-mobile-web-app-title" content="PCM">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#d9590f">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<title>PCM</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap">
@@ -1996,7 +2006,7 @@ function route(){
     window.scrollTo(0,0);
     const c=$('#chips a[aria-current=page]'), ch=$('#chips');
     if(c) ch.scrollLeft+=c.getBoundingClientRect().left-ch.getBoundingClientRect().left-ch.clientWidth/2+c.clientWidth/2;
-    document.title=NAME[id]+': powtórka z procedur';
+    document.title=NAME[id]+' · PCM';
     if(id==='slowniczek'){
       slRender();
       if(slPend!==null){
@@ -2005,7 +2015,7 @@ function route(){
       }
     }
   }else{
-    document.title='Powtórka z procedur';
+    document.title='PCM';
     if(id==='home') window.scrollTo(0,0);
   }
 }
