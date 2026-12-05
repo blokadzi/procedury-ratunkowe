@@ -11,6 +11,12 @@ Do tego słowniczek 329 pojęć (w tekście podkreślone kropkami, objaśnienie 
 
 Na iPhonie: otwórz link w Safari → Udostępnij → „Dodaj do ekranu początkowego”. Aplikacja zapisze się jako „PCM” z własną ikoną. Na Androidzie: menu Chrome → „Dodaj do ekranu głównego”.
 
-Cała aplikacja to jeden plik `index.html`, działa też otwarta prosto z dysku. Postęp („powtórzone”) zapisuje się w przeglądarce na danym urządzeniu.
+Cała aplikacja to jeden plik `index.html`, działa też otwarta prosto z dysku. Postęp (powtórzone działy i fiszki oznaczone „Umiem”) zapisuje się w przeglądarce, a po zalogowaniu także na koncie.
 
 To materiał do nauki zebrany z notatek z zajęć, nie protokół. Obowiązują aktualne wytyczne i procedury prowadzącego.
+
+## Konta
+
+Logowanie nickiem i hasłem (bez adresu e-mail) synchronizuje między urządzeniami powtórzone działy i fiszki oznaczone „Umiem”. To te same konta co w kursie [Leki ratownika](https://blokadzi.github.io/leki-ratownika/): baza Supabase, schemat i funkcje w repozytorium `leki-ratownika` (plik `supabase.sql`). Postęp PCM zapisuje się w sekcji `umiem` z kluczami `pcm:…`, więc nie miesza się z postępem kursu, a zmiana bazy nie była potrzebna.
+
+Logowanie działa w wersji z GitHuba i w pliku otwartym z dysku, gdy jest internet. Kopia na stronie Claude go nie ma, bo ta strona blokuje połączenia z zewnętrznymi serwerami; pokazuje za to link do wersji z GitHuba.

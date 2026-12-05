@@ -174,6 +174,7 @@ body.sub #home,body:has(.view:target) #home{display:none}
 <div class="chips" id="chips">
 <a href="#sample">SAMPLE</a><a href="#gcs">AVPU i GCS</a><a href="#abcde">ABCDE</a><a href="#neuro">Neurologia</a><a href="#fizykalne">Klatka i brzuch</a><a href="#ekg">EKG</a><a href="#kapno">Kapnografia</a><a href="#normy">Parametry</a><a href="#tlen">Tlenoterapia</a><a href="#bvm">Wentylacja BVM</a><a href="#leki">Leki i dawki</a><a href="#iniekcje">Iniekcje</a><a href="#dostepy">Dostępy</a><a href="#krew">Krew</a><a href="#sondy">NG i cewnik</a><a href="#pozycje">Pozycje</a><a href="#aseptyka">Aseptyka</a><a href="#zasady">Zasady</a><a href="#symulacje">Symulacje</a><a href="#slowniczek">Słowniczek</a><a href="#quiz">Sprawdź się</a>
 </div>
+<a class="kbtn" id="k-btn" href="#konto" hidden>Zaloguj</a>
 </nav>
 
 <div id="home">
@@ -215,6 +216,7 @@ body.sub #home,body:has(.view:target) #home{display:none}
 </g>
 </svg>
 </header>
+<div class="wrap"><div class="konto-pasek" id="konto-pasek" hidden></div></div>
 
 <section class="wrap must" aria-labelledby="t-must">
 <h2 id="t-must"><span class="ic"><svg><use href="#k-target"/></svg></span>Na pewno będzie</h2>
@@ -1767,11 +1769,11 @@ select{width:auto}
 <section class="view" id="quiz" aria-labelledby="t-quiz">
 <header class="vhead"><div class="wrap">
 <h2 id="t-quiz">Sprawdź się</h2>
-<p class="lead">Odpowiedz w myślach, odkryj odpowiedź i oznacz, czy umiesz. Karty „jeszcze raz” wracają na koniec talii. Zacznij od pewniaków, potem przejdź na wszystkie działy.</p>
+<p class="lead">Odpowiedz w myślach, odkryj odpowiedź i oznacz, czy umiesz. Karty oznaczone „Umiem” aplikacja zapamiętuje (po zalogowaniu na koncie), a „Jeszcze raz” wracają na koniec talii. Zacznij od pewniaków, potem przejdź na wszystkie działy.</p>
 </div></header>
 <div class="wrap vbody">
 <article class="panel quiz">
-<div class="q-top"><label for="q-filter">Talia</label><select id="q-filter"></select><span class="q-count" id="q-count"></span></div>
+<div class="q-top"><label for="q-filter">Talia</label><select id="q-filter"></select><label class="q-only"><input type="checkbox" id="q-only" checked> Tylko nieopanowane</label><span class="q-count" id="q-count"></span></div>
 <div class="q-bar"><i id="q-bar"></i></div>
 <div class="q-card" id="q-card" aria-live="polite">
 <p class="q-tag" id="q-tag"></p>
@@ -2653,6 +2655,39 @@ select{width:auto}
 </div>
 <nav class="wrap vfoot" data-foot="fizykalne"></nav>
 </section>
+<style>
+/* konto: nick + password accounts shared with the "Leki ratownika" course, progress sync */
+.kbtn{flex:none;margin-left:auto;font-weight:600;font-size:14px;text-decoration:none;padding:9px 13px;background:var(--slab2);color:var(--ink);white-space:nowrap;max-width:40vw;overflow:hidden;text-overflow:ellipsis;border:2px solid #5c4335;box-shadow:3px 3px 0 var(--sh)}
+.kbtn:hover{border-color:var(--lava)}
+.kbtn.on{background:var(--lava);color:var(--onsky);border-color:var(--onsky)}
+.konto-pasek{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin-top:18px;padding:12px 16px;background:var(--slab);border:3px solid var(--edge);box-shadow:6px 6px 0 var(--sh)}
+.konto-pasek>span{font-size:15px;line-height:1.45;flex:1 1 280px}
+.konto-pasek .btn{text-decoration:none;display:inline-flex;align-items:center}
+.kform{display:grid;gap:6px;max-width:460px}
+.kform label{font:600 14px/1.2 Oswald,"Arial Narrow",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--ember);margin-top:8px}
+.kform input{font:16px Inter,system-ui,sans-serif;min-height:48px;padding:10px 14px;background:#120c0a;color:var(--ink);border:2px solid #5c4335}
+.kform input:focus{border-color:var(--lava);outline:none}
+.kform .btn{margin-top:12px;justify-self:start}
+.kform .btn.kdel{background:#b3261e;border-color:#ffb4a8;color:#fff}
+.k-blad{color:#ffb4a8;font-weight:600;min-height:1.4em;margin:6px 0 0}
+.k-info{background:color-mix(in srgb,var(--ember) 14%,transparent);border-left:4px solid var(--ember);padding:8px 12px;margin:0 0 8px}
+.kpanel .et{font:600 13px/1.2 Oswald,"Arial Narrow",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0}
+.konto-nick{font:700 clamp(28px,4vw,40px)/1.1 Oswald,"Arial Narrow",sans-serif;color:var(--ember);margin:4px 0 6px;overflow-wrap:anywhere}
+.kbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.konto-usun summary{cursor:pointer;font:600 18px/1.3 Oswald,"Arial Narrow",sans-serif}
+.konto-usun[open] summary{margin-bottom:6px}
+.q-only{display:inline-flex;align-items:center;gap:8px;font-weight:500;color:var(--mute);cursor:pointer}
+.q-only input{width:20px;height:20px;accent-color:var(--lava);margin:0}
+.q-end{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+</style>
+<section class="view" id="konto" aria-labelledby="t-konto">
+<header class="vhead"><div class="wrap">
+<h2 id="t-konto">Konto</h2>
+<p class="lead">Wystarczy nick i hasło, bez adresu e-mail. To samo konto działa w kursie Leki ratownika. Powtórzone działy i fiszki oznaczone „Umiem” zapisują się na koncie i są takie same na każdym urządzeniu, na którym się zalogujesz.</p>
+</div></header>
+<div class="wrap vbody" id="konto-box"></div>
+<nav class="wrap vfoot"><a class="nav" href="#home">← Działy</a><a class="nav" href="#quiz">Sprawdź się →</a></nav>
+</section>
 
 <style>
 #ecg text{font:700 14px Inter,system-ui,sans-serif;fill:#6a2a10;paint-order:stroke;stroke:#f8e6d4;stroke-width:4px;stroke-linejoin:round}
@@ -2876,7 +2911,7 @@ const fmt=(x,d=2)=>Number(x).toLocaleString('pl-PL',{maximumFractionDigits:d});
 const num=v=>{const n=parseFloat(String(v).replace(',','.').replace(/\s/g,''));return Number.isFinite(n)?n:NaN;};
 
 const SECS=[['sample','SAMPLE'],['gcs','AVPU i GCS'],['abcde','ABCDE'],['neuro','Badanie neurologiczne'],['fizykalne','Badanie fizykalne'],['ekg','EKG'],['kapno','Kapnografia'],['normy','Parametry i pomiary'],['tlen','Tlenoterapia'],['bvm','Wentylacja BVM'],['leki','Leki i dawki'],['iniekcje','Iniekcje'],['dostepy','Dostępy naczyniowe'],['krew','Krew i posiewy'],['sondy','Zgłębnik i cewnik'],['pozycje','Pozycje i transfer'],['aseptyka','Aseptyka'],['zasady','Zasady i zaliczenie'],['symulacje','Symulacje i prawo'],['slowniczek','Słowniczek'],['quiz','Sprawdź się']];
-const NAME=Object.fromEntries(SECS);
+const NAME=Object.fromEntries(SECS); NAME.konto='Konto';
 const eh=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* glossary: n term, k category, s main section, o definition, t variants in text
@@ -3335,6 +3370,7 @@ function route(){
     if(c) ch.scrollLeft+=c.getBoundingClientRect().left-ch.getBoundingClientRect().left-ch.clientWidth/2+c.clientWidth/2;
     document.title=NAME[id]+' · PCM';
     if(jumpSel){const el=$(jumpSel); jumpSel=null; if(el) requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));}
+    if(id==='konto') rysKonto();
     if(id==='slowniczek'){
       slRender();
       if(slPend!==null){
@@ -3802,35 +3838,227 @@ const QZ={'Jak przygotowujesz lek z fiolki':'3','Ampułka 10 ml zawiera':'3','Ma
   'Jak wyznaczasz miejsce w mięśniu naramiennym':'3','Czym grozi za wysokie':'3','Jak wyznaczasz miejsce metodą Dżirby':'3','Dlaczego BIG':'3','Gdzie wkłuwasz IO u dorosłego':'3','Gdzie może trafić mandryn':'3','Do czego służy górny port':'3','Gdzie uciskasz, żeby zatamować':'3','Co robisz, gdy dotkniesz':'3'};
 const zOf=q=>{const s=SZ[q[0]]; if(!s||!s.includes(' ')) return s; const h=Object.entries(QZ).find(([p])=>q[1].startsWith(p)); return h?h[1]:s.split(' ')[0];};
 const nZ1=QA.filter(q=>zOf(q)==='1').length, nZ2=QA.filter(q=>zOf(q)==='2').length, nZ3=QA.filter(q=>zOf(q)==='3').length;
+/* ═══ KONTO: logowanie nickiem i hasłem, bez e-maila; te same konta co w kursie Leki ratownika ═══
+   Postęp PCM zapisuje się na koncie w sekcji „umiem”, z kluczami „pcm:…”, więc nie miesza się z postępem innych aplikacji. */
+const SYNC={url:'https://wnmvrgdbmaavbomwzhlm.supabase.co',klucz:'sb_publishable_jziT4TQfxafoPIrLq0-YjQ_9IOuIse1'};
+const SYNC_ON=!!SYNC.url&&(location.protocol==='file:'||/(^|\.)github\.io$/.test(location.hostname)||/^(localhost|127\.0\.0\.1)$/.test(location.hostname));
+const GH_URL='https://blokadzi.github.io/procedury-ratunkowe/';
+const LS_K='pcm_konto_v1', LS_P='pcm_postep_v1', PFX='pcm:';
+let pst={umiem:{},t:{}}, pstRaw=null;
+try{pstRaw=localStorage.getItem(LS_P);}catch(e){}
+try{const z=JSON.parse(pstRaw||'null'); if(z&&z.umiem) pst={umiem:z.umiem,t:z.t||{}};}catch(e){}
+if(!pstRaw){ for(const id in done) if(done[id]){pst.umiem[PFX+'s:'+id]=true; pst.t[PFX+'s:'+id]=1;} }
+const zapiszP=()=>{try{localStorage.setItem(LS_P,JSON.stringify(pst));}catch(e){}};
+const maP=k=>!!pst.umiem[PFX+k];
+function ustawP(k,v){k=PFX+k; v=!!v; if(!!pst.umiem[k]===v) return; if(v) pst.umiem[k]=true; else delete pst.umiem[k]; pst.t[k]=Date.now(); zapiszP(); planujSync();}
+let konto=null; try{konto=SYNC_ON?JSON.parse(localStorage.getItem(LS_K)||'null'):null;}catch(e){}
+let syncInfo={stan:'',czas:null}, syncTimer=null, ostatniSync=0, trybKonta='login', komunikatKonta='';
+const BLEDY={
+  NICK_NIEPOPRAWNY:'Nick musi mieć 3–20 znaków: litery, cyfry, kropka, myślnik lub podkreślnik.',
+  HASLO_ZA_KROTKIE:'Hasło musi mieć co najmniej 6 znaków.',
+  HASLO_ZA_DLUGIE:'Hasło jest za długie.',
+  NICK_ZAJETY:'Ten nick jest już zajęty. Wybierz inny albo zaloguj się.',
+  BLEDNE_DANE:'Nieprawidłowy nick lub hasło.',
+  BLEDNE_HASLO:'Nieprawidłowe hasło.',
+  SESJA_WYGASLA:'Sesja wygasła. Zaloguj się ponownie.',
+  SIEC:'Brak połączenia z serwerem. Sprawdź internet i spróbuj ponownie.'
+};
+const opisBledu=e=>BLEDY[e&&e.message]||'Nie udało się wykonać operacji. Spróbuj ponownie za chwilę.';
+async function rpc(fn,args){
+  const h={'Content-Type':'application/json',apikey:SYNC.klucz};
+  if(SYNC.klucz.startsWith('eyJ')) h.Authorization='Bearer '+SYNC.klucz;
+  let r;
+  try{r=await fetch(SYNC.url.replace(/\/+$/,'')+'/rest/v1/rpc/'+fn,{method:'POST',headers:h,body:JSON.stringify(args)});}
+  catch(e){throw new Error('SIEC');}
+  const txt=await r.text(); let j=null;
+  try{j=txt?JSON.parse(txt):null;}catch(e){}
+  if(!r.ok) throw new Error((j&&j.message)||('HTTP_'+r.status));
+  return j;
+}
+function doSerwera(){
+  const out={umiem:{}};
+  new Set([...Object.keys(pst.umiem),...Object.keys(pst.t)]).forEach(k=>{ if(k.startsWith(PFX)) out.umiem[k]={v:!!pst.umiem[k],t:pst.t[k]||0}; });
+  return out;
+}
+function zSerwera(p){
+  const przed=JSON.stringify(pst.umiem);
+  Object.entries((p&&p.umiem)||{}).forEach(([k,e])=>{
+    if(!k.startsWith(PFX)||!e||typeof e!=='object') return;
+    if(e.v) pst.umiem[k]=true; else delete pst.umiem[k];
+    pst.t[k]=+e.t||0;
+  });
+  zapiszP();
+  return JSON.stringify(pst.umiem)!==przed;
+}
+function planujSync(){ if(!konto||!SYNC_ON) return; clearTimeout(syncTimer); syncTimer=setTimeout(synchronizuj,1200); }
+function opisSync(){
+  if(!konto) return '';
+  if(syncInfo.stan==='trwa') return 'Synchronizuję…';
+  if(syncInfo.stan==='blad') return 'Brak połączenia: zmiany są zapisane na tym urządzeniu i zostaną wysłane później.';
+  if(syncInfo.czas) return 'Zsynchronizowano o '+syncInfo.czas.toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'})+'.';
+  return 'Postęp zapisuje się na koncie.';
+}
+function ustawSync(s){ syncInfo.stan=s; if(s==='ok') syncInfo.czas=new Date(); const t=opisSync(); $$('.k-status').forEach(e=>e.textContent=t); rysPrzyciskKonta(); }
+async function synchronizuj(){
+  if(!konto||!SYNC_ON) return false;
+  clearTimeout(syncTimer); ustawSync('trwa'); ostatniSync=Date.now();
+  try{
+    const r=await rpc('synchronizuj',{p_token:konto.token,p_postep:doSerwera()});
+    const zm=zSerwera(r&&r.postep);
+    ustawSync('ok');
+    if(zm) poSync();
+    return true;
+  }catch(e){
+    if(e.message==='SESJA_WYGASLA'){ wylogujLokalnie(false); komunikatKonta=BLEDY.SESJA_WYGASLA; rysKonto(); }
+    else ustawSync('blad');
+    return false;
+  }
+}
+function poSync(){
+  for(const [id] of SECS) if(id!=='quiz'&&id!=='slowniczek') done[id]=maP('s:'+id);
+  saveDone(); paintDone(); paintKnown();
+  if(full.length){ known=full.filter(c=>maP(cid(c))).length; paintCount(); }
+  if(location.hash==='#konto') rysKonto();
+}
+function wylogujLokalnie(czysc){
+  konto=null; try{localStorage.removeItem(LS_K);}catch(e){}
+  if(czysc){
+    pst={umiem:{},t:{}}; zapiszP();
+    for(const k in done) delete done[k];
+    saveDone(); paintDone(); paintKnown();
+    if(full.length){ known=0; paintCount(); }
+  }
+  syncInfo={stan:'',czas:null}; rysPrzyciskKonta();
+}
+function rysPrzyciskKonta(){
+  const b=$('#k-btn');
+  if(b){ b.hidden=!SYNC_ON; b.textContent=konto?konto.nick:'Zaloguj'; b.classList.toggle('on',!!konto); b.title=konto?opisSync():'Zaloguj się, aby mieć ten sam postęp na każdym urządzeniu'; }
+  const p=$('#konto-pasek'); if(!p) return;
+  p.hidden=false;
+  if(!SYNC_ON){ p.innerHTML=`<span>Logowanie i synchronizacja postępu działają w wersji z GitHuba.</span><a class="btn" href="${GH_URL}#konto" target="_blank" rel="noopener">Otwórz wersję z GitHuba</a>`; return; }
+  p.innerHTML=konto
+    ?`<span>Zalogowano jako <b>${eh(konto.nick)}</b>. <span class="k-status">${opisSync()}</span></span><a class="btn" href="#konto">Konto</a>`
+    :`<span>Zaloguj się, aby mieć ten sam postęp na telefonie i komputerze. Wystarczy nick i hasło; to samo konto co w kursie Leki ratownika.</span><a class="btn hot" href="#konto">Zaloguj się</a>`;
+}
+function rysKonto(){
+  const box=$('#konto-box'); if(!box) return;
+  if(!SYNC_ON){
+    box.innerHTML=`<article class="panel key"><h3>Logowanie działa w wersji z GitHuba</h3><p>Ta kopia aplikacji nie może łączyć się z serwerem kont. Otwórz <a href="${GH_URL}#konto" target="_blank" rel="noopener">blokadzi.github.io/procedury-ratunkowe</a> i zaloguj się tam. Postęp na tym urządzeniu i tak zapisuje się lokalnie.</p></article>`;
+    return;
+  }
+  const info=komunikatKonta?`<p class="k-info" role="status">${eh(komunikatKonta)}</p>`:''; komunikatKonta='';
+  if(konto){
+    const ks=Object.keys(pst.umiem), nS=ks.filter(k=>k.startsWith(PFX+'s:')).length, nQ=ks.filter(k=>k.startsWith(PFX+'q:')).length;
+    box.innerHTML=`<article class="panel key kpanel">${info}<p class="et">Zalogowano jako</p><p class="konto-nick">${eh(konto.nick)}</p><p class="k-status note">${opisSync()}</p>
+<div class="kbtns"><button type="button" class="btn hot" id="k-sync">Synchronizuj teraz</button><button type="button" class="btn" id="k-wyl">Wyloguj</button></div><div id="k-wyl-pyt"></div></article>
+<article class="panel"><h3>Co zapisuje się na koncie</h3><ul class="ul"><li><b>Powtórzone działy:</b> ${nS}.</li><li><b>Fiszki oznaczone „Umiem”:</b> ${nQ}.</li></ul><p class="note">Wylogowanie usuwa postęp PCM z tego urządzenia, a na koncie zostaje. Konto jest wspólne z kursem Leki ratownika, ale postęp każdej aplikacji zapisuje się osobno.</p></article>
+<details class="panel konto-usun"><summary>Usuń konto</summary><p class="note">Konto zostanie trwale usunięte razem z postępem ze wszystkich aplikacji, które z niego korzystają, także z kursu Leki ratownika. Tej operacji nie można cofnąć.</p>
+<form id="k-usun" class="kform"><label for="k-usun-h">Hasło</label><input id="k-usun-h" type="password" autocomplete="current-password" required><button class="btn kdel" type="submit">Usuń konto na stałe</button><p class="k-blad" id="k-usun-blad" role="alert"></p></form></details>`;
+    $('#k-sync').onclick=()=>synchronizuj();
+    $('#k-wyl').onclick=async()=>{
+      const b=$('#k-wyl'); b.disabled=true; b.textContent='Wylogowuję…';
+      const ok=await synchronizuj();
+      if(!ok&&konto){
+        const b2=$('#k-wyl'); if(b2){b2.disabled=false; b2.textContent='Wyloguj';}
+        $('#k-wyl-pyt').innerHTML='<p class="k-blad">Nie udało się zapisać ostatnich zmian na koncie, bo nie ma połączenia z serwerem. Po wylogowaniu znikną z tego urządzenia.</p><button type="button" class="btn" id="k-wyl-mimo">Wyloguj mimo to</button>';
+        $('#k-wyl-mimo').onclick=()=>wyloguj();
+        return;
+      }
+      if(konto) wyloguj();
+    };
+    $('#k-usun').onsubmit=async e=>{
+      e.preventDefault();
+      const b=$('#k-usun button'); b.disabled=true;
+      try{ await rpc('usun_konto',{p_token:konto.token,p_haslo:$('#k-usun-h').value}); wylogujLokalnie(false); komunikatKonta='Konto zostało usunięte. Postęp na tym urządzeniu pozostał bez zmian.'; rysKonto(); }
+      catch(err){ b.disabled=false; $('#k-usun-blad').textContent=opisBledu(err); }
+    };
+    return;
+  }
+  const rej=trybKonta==='rejestracja';
+  box.innerHTML=`<div class="segs"><button type="button" id="k-tl" aria-pressed="${!rej}">Mam konto</button><button type="button" id="k-tr" aria-pressed="${rej}">Nowe konto</button></div>
+<form class="panel kform" id="k-form" novalidate>${info}
+<label for="k-nick">Nick</label><input id="k-nick" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="20" required>
+<label for="k-haslo">Hasło</label><input id="k-haslo" type="password" autocomplete="${rej?'new-password':'current-password'}" required>
+${rej?'<label for="k-haslo2">Powtórz hasło</label><input id="k-haslo2" type="password" autocomplete="new-password" required>':''}
+<button class="btn hot" type="submit" id="k-ok">${rej?'Załóż konto':'Zaloguj się'}</button><p class="k-blad" id="k-blad" role="alert"></p></form>
+<p class="note">${rej?'Nick: 3–20 znaków (litery, cyfry, kropka, myślnik, podkreślnik). Hasło: co najmniej 6 znaków. ':'Masz konto w kursie Leki ratownika? Zaloguj się tym samym nickiem i hasłem. '}Hasła nie da się odzyskać ani zresetować, bo konto nie ma adresu e-mail: zapisz je w bezpiecznym miejscu. Postęp zapisany wcześniej na tym urządzeniu zostanie dołączony do konta.</p>`;
+  $('#k-tl').onclick=()=>{trybKonta='login'; rysKonto();};
+  $('#k-tr').onclick=()=>{trybKonta='rejestracja'; rysKonto();};
+  $('#k-form').onsubmit=async e=>{
+    e.preventDefault();
+    const nick=$('#k-nick').value.trim(), haslo=$('#k-haslo').value, bl=$('#k-blad');
+    if(!/^[A-Za-z0-9ąćęłńóśźżĄĆĘŁŃÓŚŹŻ._-]{3,20}$/.test(nick)){ bl.textContent=BLEDY.NICK_NIEPOPRAWNY; return; }
+    if(haslo.length<6){ bl.textContent=BLEDY.HASLO_ZA_KROTKIE; return; }
+    if(rej&&haslo!==$('#k-haslo2').value){ bl.textContent='Hasła nie są takie same.'; return; }
+    const ok=$('#k-ok'); ok.disabled=true; ok.textContent=rej?'Zakładam konto…':'Loguję…'; bl.textContent='';
+    try{
+      const r=await rpc(rej?'rejestracja':'logowanie',{p_nick:nick,p_haslo:haslo});
+      konto={token:r.token,nick:r.nick}; try{localStorage.setItem(LS_K,JSON.stringify(konto));}catch(err){}
+      await synchronizuj();
+      komunikatKonta=rej?'Konto zostało założone.':'Zalogowano.';
+      rysPrzyciskKonta(); rysKonto();
+    }catch(err){ ok.disabled=false; ok.textContent=rej?'Załóż konto':'Zaloguj się'; bl.textContent=opisBledu(err); }
+  };
+}
+async function wyloguj(){
+  const t=konto&&konto.token;
+  wylogujLokalnie(true);
+  if(t) rpc('wyloguj',{p_token:t}).catch(()=>{});
+  komunikatKonta='Wylogowano. Postęp jest zapisany na koncie, a z tego urządzenia został usunięty.';
+  rysKonto();
+}
+addEventListener('online',()=>synchronizuj());
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'&&Date.now()-ostatniSync>30000) synchronizuj(); });
+
 const qf=$('#q-filter'), qa=$('#q-a'), qShow=$('#q-show'), qYes=$('#q-yes'), qNo=$('#q-no');
 const nMust=QA.filter(q=>q[3]).length;
 const nGl=GL.filter(g=>g.t.length).length;
 qf.innerHTML=`<option value="must">Pewniaki (${nMust})</option><option value="all">Wszystkie działy (${QA.length})</option><option value="z1">Zajęcia 1 · 14.11 (${nZ1})</option><option value="z2">Zajęcia 2 · 15.11 (${nZ2})</option><option value="z3">Zajęcia 3 · 5.12 (${nZ3})</option><option value="gloss">Pojęcia ze słowniczka (${nGl})</option>`+SECS.filter(s=>s[0]!=='quiz'&&s[0]!=='slowniczek').map(([id,n])=>`<option value="${id}">${n} (${QA.filter(q=>q[0]===id).length})</option>`).join('');
-let deck=[], known=0, total=0;
+let deck=[], known=0, total=0, full=[], qOnly=true;
+try{qOnly=localStorage.getItem('pr-qonly')!=='0';}catch(e){}
+const qOnlyEl=$('#q-only'); if(qOnlyEl) qOnlyEl.checked=qOnly;
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+/* stable card id: hash of section + question, so "Umiem" survives reloads and syncs between devices */
+const hid=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0).toString(36);};
+const CID=new WeakMap();
+const cid=c=>{let v=CID.get(c); if(!v){v='q:'+hid(c[0]+'|'+c[1]); CID.set(c,v);} return v;};
+const deckOf=f=>f==='gloss'?GL.filter(g=>g.t.length).map(g=>[g.s,`Co oznacza: ${g.n}?`,g.o]):QA.filter(q=>f==='all'||(f==='must'?q[3]:f==='z1'?zOf(q)==='1':f==='z2'?zOf(q)==='2':f==='z3'?zOf(q)==='3':q[0]===f));
+function paintCount(){ $('#q-bar').style.width=(total?known/total*100:0)+'%'; $('#q-count').textContent=`Umiem ${known} z ${total}`; }
+function paintKnown(){
+  for(const z of ['1','2','3']){
+    const b=$('#zq'+z); if(!b) continue;
+    const L=QA.filter(q=>zOf(q)===z), k=L.filter(q=>maP(cid(q))).length;
+    b.textContent=k?`Fiszki z zajęć ${z} · umiem ${k} z ${L.length} →`:`Fiszki z zajęć ${z} (${L.length}) →`;
+  }
+}
 function showCard(){
-  qa.hidden=true;
-  $('#q-bar').style.width=(total?known/total*100:0)+'%';
-  $('#q-count').textContent=`Umiem ${known} z ${total}`;
+  qa.hidden=true; paintCount();
   if(!deck.length){
-    $('#q-tag').textContent=''; $('#q-q').textContent=total?'Cała talia opanowana.':'Brak kart w tej talii.';
-    qa.hidden=false; qa.innerHTML=`<p>Umiesz ${known} z ${total} kart. Wybierz inną talię albo przetasuj tę od nowa.</p><button type="button" class="btn hot" id="q-again">Przetasuj od nowa</button>`;
+    const all=total&&known>=total;
+    $('#q-tag').textContent=''; $('#q-q').textContent=!total?'Brak kart w tej talii.':all?'Cała talia opanowana.':'Koniec talii.';
+    qa.hidden=false;
+    qa.innerHTML=total?`<p>Umiesz ${known} z ${total} kart.${all?' Możesz powtórzyć całą talię albo wybrać inną.':''}</p><div class="q-end"><button type="button" class="btn hot" id="q-again">${all?'Powtórz całą talię':'Przetasuj od nowa'}</button>${known?'<button type="button" class="btn" id="q-reset">Wyczyść „umiem” w tej talii</button>':''}</div>`:'';
     qShow.hidden=true; qYes.hidden=true; qNo.hidden=true; return;
   }
   const c=deck[0];
-  $('#q-tag').innerHTML=NAME[c[0]]+(c[3]?' <span class="tag">pewniak</span>':'');
+  $('#q-tag').innerHTML=NAME[c[0]]+(c[3]?' <span class="tag">pewniak</span>':'')+(maP(cid(c))?' <span class="tag z">umiem</span>':'');
   $('#q-q').textContent=c[1]; qa.textContent=c[2]; glossUnit(qa);
   qShow.hidden=false; qYes.hidden=true; qNo.hidden=true;
 }
-function setDeck(f){
-  qf.value=f;
-  deck=shuffle(f==='gloss'?GL.filter(g=>g.t.length).map(g=>[g.s,`Co oznacza: ${g.n}?`,g.o]):QA.filter(q=>f==='all'||(f==='must'?q[3]:f==='z1'?zOf(q)==='1':f==='z2'?zOf(q)==='2':f==='z3'?zOf(q)==='3':q[0]===f)));
-  total=deck.length;known=0;showCard();
-}
+function deal(all){ deck=shuffle(full.filter(c=>all||!qOnly||!maP(cid(c)))); showCard(); }
+function setDeck(f){ qf.value=f; full=deckOf(f); total=full.length; known=full.filter(c=>maP(cid(c))).length; deal(false); }
 qShow.addEventListener('click',()=>{qa.hidden=false;qShow.hidden=true;qYes.hidden=false;qNo.hidden=false;qYes.focus();});
-qYes.addEventListener('click',()=>{deck.shift();known++;showCard();if(!qShow.hidden)qShow.focus();});
-qNo.addEventListener('click',()=>{deck.push(deck.shift());showCard();qShow.focus();});
-$('#q-card').addEventListener('click',e=>{if(e.target.id==='q-again')setDeck(qf.value);});
+qYes.addEventListener('click',()=>{const c=deck.shift(); if(c&&!maP(cid(c))){ustawP(cid(c),true);known++;} showCard(); paintKnown(); if(!qShow.hidden)qShow.focus();});
+qNo.addEventListener('click',()=>{const c=deck.shift(); if(c){ if(maP(cid(c))){ustawP(cid(c),false);known--;} deck.push(c); } showCard(); paintKnown(); qShow.focus();});
+$('#q-card').addEventListener('click',e=>{
+  if(e.target.id==='q-again') deal(known>=total);
+  if(e.target.id==='q-reset'){
+    const b=e.target;
+    if(!b.dataset.arm){ b.dataset.arm='1'; b.textContent='Na pewno? Kliknij jeszcze raz'; return; }
+    full.forEach(c=>ustawP(cid(c),false)); known=0; paintKnown(); deal(false);
+  }
+});
+if(qOnlyEl) qOnlyEl.addEventListener('change',()=>{ qOnly=qOnlyEl.checked; try{localStorage.setItem('pr-qonly',qOnly?'1':'0');}catch(e){} deal(false); });
 qf.addEventListener('change',()=>setDeck(qf.value));
 setDeck('must');
 $('#qband-n').textContent=`${QA.length} fiszek z całego materiału, w tym ${nMust} pewniaków. Talie z każdego działu osobno.`;
@@ -3875,7 +4103,7 @@ for(const [sid,list] of Object.entries(ZP)) for(const p of $$(`#${sid} .panel`))
   const m=list.find(([k])=>h.textContent.trim().startsWith(k));
   if(m){p.dataset.z=m[1]; h.insertAdjacentHTML('beforebegin',`<span class="zp ${ZC[m[1]]}">${m[1].includes(' ')?'Zajęcia '+m[1].replace(' ',' i '):'Zajęcia '+m[1]}</span>`);}
 }
-$('#zq1').textContent=`Fiszki z zajęć 1 (${nZ1}) →`; $('#zq2').textContent=`Fiszki z zajęć 2 (${nZ2}) →`; $('#zq3').textContent=`Fiszki z zajęć 3 (${nZ3}) →`;
+paintKnown();
 const GV=$$('[data-gv]');
 function setGV(m){GV.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gv===m))); $('#zgrid').hidden=m!=='zaj'; $('#ggrid').hidden=m==='zaj'; try{localStorage.setItem('pr-gv',m);}catch(e){}}
 let gv='zaj'; try{gv=localStorage.getItem('pr-gv')==='tem'?'tem':'zaj';}catch(e){}
@@ -3892,7 +4120,7 @@ $('#slband-n').textContent=`${GL.length} pojęć fachowych z definicjami, z wysz
 
 document.addEventListener('click',e=>{
   const d=e.target.closest('[data-done]');
-  if(d){const id=d.dataset.done;done[id]=!done[id];saveDone();paintDone();}
+  if(d){const id=d.dataset.done;done[id]=!done[id];saveDone();paintDone();ustawP('s:'+id,done[id]);}
   const jp=e.target.closest('[data-jump]');
   if(jp) jumpSel=jp.dataset.jump;
   const q=e.target.closest('[data-qf]');
@@ -3903,8 +4131,10 @@ document.addEventListener('click',e=>{
   if(ta){slF='all';slQ='';$('#sl-q').value='';slPend=ta.dataset.key;}
 });
 paintDone();
+rysPrzyciskKonta(); rysKonto();
 addEventListener('hashchange',route);
 route();
+synchronizuj();
 }
 </script>
 </body>
