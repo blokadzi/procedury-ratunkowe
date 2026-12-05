@@ -87,6 +87,21 @@ b,strong{font-weight:600}
 <symbol id="k-eye" viewBox="0 0 32 32"><path d="M2 16 8 9H24L30 16 24 23H8Z M13 13H19V19H13Z"/></symbol>
 <symbol id="k-speech" viewBox="0 0 32 32"><path d="M4 6H28V21H14L8 27V21H4Z M9 12H23 M9 16H18"/></symbol>
 <symbol id="k-move" viewBox="0 0 32 32"><path d="M16 3V29 M3 16H29 M12 7 16 3 20 7 M12 25 16 29 20 25 M7 12 3 16 7 20 M25 12 29 16 25 20"/></symbol>
+<symbol id="i-krew" viewBox="0 0 32 32"><path d="M11 3H21V7H11Z M12 7V26L16 30 20 26V7 M12 17H20"/></symbol>
+<symbol id="i-sondy" viewBox="0 0 32 32"><path d="M5 3H9V17L15 23H23 M23 19H30V30H23Z M25 23H28"/></symbol>
+<symbol id="i-sym" viewBox="0 0 32 32"><path d="M7 5H25V30H7Z M12 3H20V7H12Z M10 19H13L15 14 18 23 20 17H23"/></symbol>
+<symbol id="k-woman" viewBox="0 0 32 32"><path d="M13 2H19V8H13Z M9 26 16 10 23 26Z M13 26V31 M19 26V31"/></symbol>
+<symbol id="k-man" viewBox="0 0 32 32"><path d="M13 2H19V8H13Z M10 10H22V22H10Z M12 22V31 M20 22V31"/></symbol>
+<symbol id="k-kids" viewBox="0 0 32 32"><path d="M6 9H11V14H6Z M4 16H13V24H4Z M21 7H26V12H21Z M19 14H28V24H19Z M6 24V29 M11 24V29 M21 24V29 M26 24V29"/></symbol>
+<symbol id="p-pac" viewBox="0 0 48 48"><path d="M18 6H30V18H18Z M8 44V32L16 24H32L40 32V44"/></symbol>
+<symbol id="p-zlec" viewBox="0 0 48 48"><path d="M12 4H30L38 12V44H12Z M30 4V12H38 M18 22H32 M18 30H32 M18 38H26"/></symbol>
+<symbol id="p-tube" viewBox="0 0 48 48"><path d="M18 4H30V10H18Z M20 10V40L24 44 28 40V10 M20 28H28"/></symbol>
+<symbol id="p-label" viewBox="0 0 48 48"><path d="M6 14H32L42 24 32 34H6Z M12 20H26 M12 28H22"/></symbol>
+<symbol id="p-box" viewBox="0 0 48 48"><path d="M6 16H42V40H6Z M6 24H42 M20 16V8H28V16"/></symbol>
+<symbol id="p-vac" viewBox="0 0 48 48"><path d="M2 24H14 M14 16H34V32H14Z M34 20H44V28H34"/></symbol>
+<symbol id="p-fly" viewBox="0 0 48 48"><path d="M4 24H12 M12 24 20 14 22 24 20 34Z M22 24H34L40 30V44"/></symbol>
+<symbol id="p-syr" viewBox="0 0 48 48"><path d="M2 24H10 M10 20H14V28H10Z M14 16H36V32H14Z M36 22H42V26H36Z M42 14V34 M20 16V22 M26 16V22 M32 16V22"/></symbol>
+<symbol id="p-cap" viewBox="0 0 48 48"><path d="M8 4 14 44 M30 14H42V20H30Z M32 20V40L36 44 40 40V20"/></symbol>
 <symbol id="p-mask" viewBox="0 0 48 48"><path d="M14 8H34L42 30 34 40H14L6 30Z M10 30H38 M20 18H28"/></symbol>
 <symbol id="p-filter" viewBox="0 0 48 48"><path d="M12 12H36V36H12Z M12 20H36 M12 28H36 M24 3V12 M24 36V45"/></symbol>
 <symbol id="p-valve" viewBox="0 0 48 48"><path d="M4 14H32V44 M4 24H22V44 M32 22H42V32H32"/></symbol>
@@ -154,7 +169,7 @@ body.sub #home,body:has(.view:target) #home{display:none}
 <nav class="secnav" id="secnav" aria-label="Działy">
 <a class="home" href="#home">← Działy</a>
 <div class="chips" id="chips">
-<a href="#sample">SAMPLE</a><a href="#gcs">AVPU i GCS</a><a href="#abcde">ABCDE</a><a href="#ekg">EKG</a><a href="#kapno">Kapnografia</a><a href="#normy">Parametry</a><a href="#tlen">Tlenoterapia</a><a href="#bvm">Wentylacja BVM</a><a href="#leki">Leki i dawki</a><a href="#iniekcje">Iniekcje</a><a href="#dostepy">Dostępy</a><a href="#pozycje">Pozycje</a><a href="#aseptyka">Aseptyka</a><a href="#zasady">Zasady</a><a href="#slowniczek">Słowniczek</a><a href="#quiz">Sprawdź się</a>
+<a href="#sample">SAMPLE</a><a href="#gcs">AVPU i GCS</a><a href="#abcde">ABCDE</a><a href="#ekg">EKG</a><a href="#kapno">Kapnografia</a><a href="#normy">Parametry</a><a href="#tlen">Tlenoterapia</a><a href="#bvm">Wentylacja BVM</a><a href="#leki">Leki i dawki</a><a href="#iniekcje">Iniekcje</a><a href="#dostepy">Dostępy</a><a href="#krew">Krew</a><a href="#sondy">NG i cewnik</a><a href="#pozycje">Pozycje</a><a href="#aseptyka">Aseptyka</a><a href="#zasady">Zasady</a><a href="#symulacje">Symulacje</a><a href="#slowniczek">Słowniczek</a><a href="#quiz">Sprawdź się</a>
 </div>
 </nav>
 
@@ -211,6 +226,8 @@ body.sub #home,body:has(.view:target) #home{display:none}
 <li><a href="#bvm"><b>Rękoczyn Esmarcha,</b> opisowo<span>Był na kolokwium i większość go nie opisała</span></a></li>
 <li><a href="#leki"><b>Liczenie dawek w głowie</b> (adrenalina)<span>Na scenkach od razu podajesz rozcieńczenie i przepływ</span></a></li>
 <li><a href="#pozycje"><b>Pozycja Trendelenburga</b><span>„Proszę zapisać, na pewno pojawi się jeszcze nieraz”</span></a></li>
+<li><a href="#iniekcje"><b>Miejsce wkłucia IO w piszczel</b><span>„O piszczel na pewno Państwa zapytam”: 2 cm przyśrodkowo od guzowatości, nieco poniżej</span></a></li>
+<li><a href="#dostepy"><b>EJV to dostęp obwodowy</b><span>Na wejściówce część grupy napisała „centralny”, choć prowadzący mocno to podkreślał</span></a></li>
 <li><a href="#zasady"><b>Poprawne nazwy i barotrauma</b><span>Kaniula donosowa, pojemnik twardościenny, rękoczyn Esmarcha</span></a></li>
 </ul>
 </section>
@@ -238,6 +255,13 @@ body.sub #home,body:has(.view:target) #home{display:none}
 <a class="row" href="#iniekcje"><svg class="ico"><use href="#i-iniekcje"/></svg><span><b>Iniekcje</b><small>ID, SC, IM, IV, IO: kąty, miejsca, szybkość</small></span><i class="ok">✓ powtórzone</i></a>
 <a class="row" href="#dostepy"><svg class="ico"><use href="#i-dostepy"/></svg><span><b>Dostępy naczyniowe</b><small>Wenflony, IV, EJV, IO, płyny</small></span><i class="ok">✓ powtórzone</i></a>
 </nav><a class="btn zq" id="zq2" href="#quiz" data-qf="z2">Fiszki z zajęć 2 →</a></article>
+<article class="zaj"><header class="zh"><span class="zn">3</span><span class="zt"><b>Zajęcia 3</b><small>sobota 5 grudnia</small></span></header><p class="zsum">Wejściówka z zajęć 1 i 2, miejsca IM i IO, pobieranie krwi i posiewy, zgłębnik NG, cewnikowanie, opatrunek, przypadki do symulacji i kompetencje.</p><nav>
+<a class="row" href="#iniekcje" data-jump="#im-miejsca"><svg class="ico"><use href="#i-iniekcje"/></svg><span><b>Iniekcje: plakaty IM i miejsca IO</b><small>Hochstetter, Dżirby, naramienny, udo; IO w piszczel i kość ramienną</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#krew"><svg class="ico"><use href="#i-krew"/></svg><span><b>Krew i posiewy</b><small>Zestawy, droga próbki, staza, hemoliza, kolejność butelek</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#sondy"><svg class="ico"><use href="#i-sondy"/></svg><span><b>Zgłębnik NG i cewnik</b><small>NEX i NEMU, pH 1–5,5, rodzaje cewników, Fr, woda do balonu</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#dostepy" data-jump="#dostepy [data-z~=&quot;3&quot;]"><svg class="ico"><use href="#i-dostepy"/></svg><span><b>Ćwiczenia z wkłuć</b><small>Mandryn, staza, górny port, koreczek, zakłucie</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#symulacje"><svg class="ico"><use href="#i-sym"/></svg><span><b>Symulacje, opatrunek, prawo</b><small>Trzy przypadki, wejściówka 5.12, Dz.U. 2025 poz. 576</small></span><i class="ok">✓ powtórzone</i></a>
+</nav><a class="btn zq" id="zq3" href="#quiz" data-qf="z3">Fiszki z zajęć 3 →</a></article>
 </div>
 <div class="ggrid" id="ggrid" hidden>
 <article class="grp g-ocena"><h3>Ocena pacjenta</h3><nav>
@@ -258,11 +282,14 @@ body.sub #home,body:has(.view:target) #home{display:none}
 <a class="row" href="#leki"><svg class="ico"><use href="#i-leki"/></svg><span><b>Leki i dawki</b><small>Kontrola, wzór, kalkulatory adrenaliny</small></span><i class="ok">✓ powtórzone</i></a>
 <a class="row" href="#iniekcje"><svg class="ico"><use href="#i-iniekcje"/></svg><span><b>Iniekcje</b><small>ID, SC, IM, IV, IO: kąty, miejsca, szybkość</small></span><i class="ok">✓ powtórzone</i></a>
 <a class="row" href="#dostepy"><svg class="ico"><use href="#i-dostepy"/></svg><span><b>Dostępy naczyniowe</b><small>Wenflony, IV, EJV, IO, płyny</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#krew"><svg class="ico"><use href="#i-krew"/></svg><span><b>Krew i posiewy</b><small>Zestawy, staza, hemoliza, kolejność butelek</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#sondy"><svg class="ico"><use href="#i-sondy"/></svg><span><b>Zgłębnik NG i cewnik</b><small>NEX, pH 1–5,5, Foley, rozmiary Fr</small></span><i class="ok">✓ powtórzone</i></a>
 <a class="row" href="#pozycje"><svg class="ico"><use href="#i-pozycje"/></svg><span><b>Pozycje i transfer</b><small>Kto siedzi, kto leży, Trendelenburg</small></span><i class="ok">✓ powtórzone</i></a>
 </nav></article>
 <article class="grp g-podstawy"><h3>Podstawy pracy</h3><nav>
 <a class="row" href="#aseptyka"><svg class="ico"><use href="#i-aseptyka"/></svg><span><b>Aseptyka</b><small>Definicje, 5 momentów, sprzęt jałowy</small></span><i class="ok">✓ powtórzone</i></a>
 <a class="row" href="#zasady"><svg class="ico"><use href="#i-zasady"/></svg><span><b>Zasady i zaliczenie</b><small>6 pytań, błędy, poprawne nazwy</small></span><i class="ok">✓ powtórzone</i></a>
+<a class="row" href="#symulacje"><svg class="ico"><use href="#i-sym"/></svg><span><b>Symulacje i prawo</b><small>3 przypadki, opatrunek, kompetencje</small></span><i class="ok">✓ powtórzone</i></a>
 </nav></article>
 </div>
 <div class="bands">
@@ -492,6 +519,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:8px}
 <details class="case"><summary>Po urazie głowy. Oczy otwiera na polecenie, na pytania odpowiada pojedynczymi słowami bez związku, ręką sięga do miejsca bodźca bólowego.</summary><p><b>E3 V3 M5 = 11.</b> Sięganie do bodźca to lokalizacja bólu (M5).</p></details>
 <details class="case"><summary>Pacjent zaintubowany. Oczu nie otwiera, na ból zgina kończyny górne.</summary><p><b>E1 VT M3.</b> V nieoceniane, nie wpisujesz 1; zgięcie na ból to odkorowanie (M3).</p></details>
 <details class="case"><summary>Głęboko upojony mężczyzna śpi na ławce. Nie otwiera oczu, nie mówi, nie reaguje ruchem na ból.</summary><p><b>E1 V1 M1 = 3</b> formalnie. Monitorujesz drożność i oddech, mierzysz glikemię, szukasz urazu. Sam wynik 3 u upojonego nie oznacza automatycznie intubacji.</p></details>
+<details class="case"><summary><span class="zp c">Wejściówka 5.12</span> 45 lat, po upadku. Oczy otwiera dopiero, gdy się do niego zwrócisz. Odpowiada na pytania i jest zorientowany co do miejsca i czasu. Poleceń ruchowych nie wykonuje, ale na bodziec bólowy sięga ręką do miejsca ucisku.</summary><p><b>E3 V5 M5 = 13.</b> Sięganie do miejsca bodźca to lokalizacja bólu (M5); cofnięcie kończyny byłoby ucieczką (M4).</p></details>
 </article>
 </div>
 <nav class="wrap vfoot" data-foot="gcs"></nav>
@@ -1257,11 +1285,13 @@ select{width:auto}
 </article>
 </div>
 
-<h3 style="font-size:clamp(24px,2.8vw,30px);margin-top:4px">Miejsca IM wyznaczasz od kości, nie od mięśnia</h3>
+<span class="zp ab">Zajęcia 2 i 3</span>
+<h3 id="im-miejsca" style="font-size:clamp(24px,2.8vw,30px);margin-top:4px">Miejsca IM wyznaczasz od kości, nie od mięśnia</h3>
 <div class="sites">
-<div class="site"><h3>Naramienny</h3><p class="lat">m. deltoideus</p><p>Wyczuj <b>wyrostek barkowy łopatki</b> (acromion). Wkłucie w środkowej, dobrze rozwiniętej części mięśnia poniżej wyrostka. Nie za wysoko, bo możesz uszkodzić struktury barku.</p></div>
-<div class="site"><h3>Obszerny boczny uda</h3><p class="lat">m. vastus lateralis</p><p>Wyznacz <b>krętarz większy</b> (trochanter major) i <b>kłykieć boczny kości udowej</b>. Tę odległość dzielisz na trzy części i wkłuwasz w <b>środkową trzecią</b>, przednio-bocznie.</p></div>
-<div class="site key"><h3>Brzuszno-pośladkowy</h3><p class="lat">ventrogluteal, m. gluteus medius</p><p>Punkty: <b>krętarz większy</b>, <b>kolec biodrowy przedni górny</b> (SIAS), <b>grzebień biodrowy</b>. Mięsień pośladkowy średni leży między nimi.</p><p class="note">Technika podręcznikowa: dłoń na krętarzu, palec wskazujący na kolcu, środkowy wzdłuż grzebienia; wkłuwasz w środek litery V.</p><p><b>Nie „górny zewnętrzny kwadrant”.</b> Dzielenie pośladka na cztery części to metoda sprzed ok. 30 lat, dziś nieakceptowana: u osób otyłych i bardzo szczupłych proporcje się nie zgadzają, a błąd grozi uszkodzeniem <b>nerwu kulszowego</b>.</p></div>
+<div class="site"><h3>Naramienny</h3><p class="lat">m. deltoideus</p><p>Wyczuj <b>wyrostek barkowy łopatki</b> (acromion). Odmierz <b>2–3 palce (ok. 3–5 cm)</b> poniżej i wkłuj w środek najgrubszej części mięśnia, na bocznej powierzchni ramienia. Do małych objętości, często szczepionek: zwykle jednorazowo <b>do 2 ml</b>.</p><p><b>Za wysoko:</b> kaletka podbarkowa. <b>Za nisko:</b> nerw promieniowy.</p><p class="note">Prowadzący: dwa palce poniżej wyrostka barkowego to najpewniejszy sposób wyznaczenia.</p></div>
+<div class="site"><h3>Obszerny boczny uda</h3><p class="lat">m. vastus lateralis</p><p>Wyznacz <b>krętarz większy</b> i okolicę nad kolanem po bocznej stronie uda (<b>kłykieć boczny kości udowej</b>). Tę odległość dzielisz na trzy części i wkłuwasz w <b>środkową trzecią</b> bocznej powierzchni uda.</p><p>Preferowane miejsce u niemowląt i małych dzieci. Unikasz przedniej i przyśrodkowej powierzchni uda oraz miejsc z obrzękiem, bliznami albo siniakami.</p></div>
+<div class="site key"><h3>Brzuszno-pośladkowy</h3><p class="lat">metoda von Hochstettera, m. gluteus medius</p><p>Jedno z najbezpieczniejszych miejsc u dorosłych. <b>Nasada dłoni na krętarzu większym</b>, palec wskazujący w stronę <b>kolca biodrowego przedniego górnego</b> (SIAS), środkowy wzdłuż <b>grzebienia biodrowego</b>. Wkłuwasz w środek pola między tymi palcami.</p><p class="note">Po prawej stronie pacjenta używasz lewej dłoni, po lewej prawej.</p><p><b>Podział pośladka na cztery części:</b> na zajęciach 2 prowadzący nazwał go metodą przestarzałą, bo u osób otyłych i bardzo szczupłych proporcje się nie zgadzają, a błąd grozi uszkodzeniem <b>nerwu kulszowego</b>. Na wejściówce 5.12 zaliczał jednak każdą metodę opisaną w literaturze, także tę.</p></div>
+<div class="site"><span class="zp c">Zajęcia 3</span><h3>Pośladkowy wielki</h3><p class="lat">metoda Dżirby, linie orientacyjne</p><p>Wyznacz szerokość pośladka od szpary pośladkowej do bocznego obrysu. Przez środek <b>zewnętrznej połowy</b> pośladka prowadzisz <b>linię pionową</b>, a od <b>kolca biodrowego przedniego górnego</b> <b>linię poziomą</b>. Wkłuwasz w punkcie przecięcia, w górno-zewnętrznej części pośladka.</p><p><b>Nie za przyśrodkowo i nie za nisko:</b> tam biegną nerw kulszowy i duże naczynia. Prowadzący: metoda stosowana rzadko, ale trzeba ją znać.</p></div>
 </div>
 
 <article class="panel">
@@ -1308,12 +1338,12 @@ select{width:auto}
 </g>
 </svg><figcaption>Wszystkie punkty leżą tam, gdzie kość jest tuż pod skórą.</figcaption></figure>
 <ol class="io-sites">
-<li><span class="n">1</span><span><b>Bliższa nasada piszczeli:</b> ok. 3 cm (dwa palce) poniżej rzepki i ok. 2 cm (palec) przyśrodkowo od guzowatości piszczeli, na płaskiej powierzchni kości.</span></li>
-<li><span class="n">2</span><span><b>Dalsza piszczel:</b> ok. 3 cm powyżej najbardziej wystającego punktu kostki przyśrodkowej.</span></li>
-<li><span class="n">3</span><span><b>Guzek większy kości ramiennej:</b> ręka pacjenta na brzuchu, łokieć przy tułowiu; wkłucie w najbardziej wystający punkt guzka.</span></li>
+<li><span class="n">1</span><span><b>Bliższa nasada piszczeli:</b> ok. <b>2 cm przyśrodkowo od guzowatości piszczeli</b> i nieco poniżej, na płaskiej powierzchni kości. Pierwszy wybór prowadzącego; „o to miejsce na pewno zapytam”.</span></li>
+<li><span class="n">2</span><span><b>Dalsza piszczel:</b> <b>2–3 cm powyżej kostki przyśrodkowej</b>, po stronie przyśrodkowej.</span></li>
+<li><span class="n">3</span><span><b>Guzek większy kości ramiennej:</b> 1–2 cm powyżej szyjki chirurgicznej; ręka pacjenta na brzuchu, łokieć przy tułowiu. Gdy np. obie kończyny dolne są złamane albo amputowane.</span></li>
 </ol>
 </div>
-<p class="note">Punkty i technika według instrukcji EZ-IO dla dorosłych; slajdów z techniką IO na zajęciach nie było. Zawsze obowiązuje instrukcja producenta zestawu, który masz w karetce (BIG ma własną).</p>
+<p class="note">Punkty orientacyjne ze slajdu z zajęć 3. Kroki techniki według instrukcji EZ-IO dla dorosłych; zawsze obowiązuje instrukcja producenta zestawu, który masz w karetce (BIG ma własną).</p>
 <div class="io-cols">
 <div><h4>Technika (EZ-IO)</h4>
 <ol class="nsteps">
@@ -1322,7 +1352,7 @@ select{width:auto}
 <li><span>Wiercisz z lekkim naciskiem, aż poczujesz utratę oporu: igła jest w jamie szpikowej. Nie dociskasz na siłę.</span></li>
 <li><span>Wyjmujesz mandryn prosto do pojemnika, zakładasz stabilizator i przedłużkę wypełnioną solą.</span></li>
 <li><span>Potwierdzasz położenie: igła stoi stabilnie sama, przepłukanie idzie swobodnie i bez obrzęku; czasem da się zaaspirować szpik.</span></li>
-<li><span>Przepłukujesz szybkim bolusem 10 ml soli (dorosły); bez tego przepływ bywa słaby. U przytomnego przepłukanie boli, dlatego wcześniej podaje się lidokainę według protokołu.</span></li>
+<li><span>Przepłukujesz szybkim bolusem 10 ml soli (dorosły); bez tego przepływ bywa słaby. Instrukcja EZ-IO przewiduje u przytomnego lidokainę przed przepłukaniem; prowadzący: w sytuacji wymagającej IO zwykle nie ma czasu na znieczulenie.</span></li>
 <li><span>Płyny podajesz pod ciśnieniem (worek ciśnieniowy albo strzykawka), bo grawitacyjnie płyną przez szpik za wolno.</span></li>
 <li><span>Obserwujesz kończynę: obrzęk oznacza wynaczynienie i ryzyko zespołu ciasnoty przedziałów. IO to dostęp na krótko; zastępujesz go IV, gdy tylko się da.</span></li>
 </ol>
@@ -1333,6 +1363,10 @@ select{width:auto}
 <li>Przeciwwskazania: złamanie kości docelowej, zakażenie miejsca, IO w tej kości w ostatnich <b>48 h</b>, proteza lub duża operacja.</li>
 <li>Nie udaje się, gdy pacjent poruszy się przy wkłuciu, w tym miejscu było złamanie albo zawiedzie sprzęt: bierzesz nową igłę i próbujesz dalej. W zespole prowadzącego skuteczność ok. 90%.</li>
 <li>Powikłania: złamanie jatrogenne, zakażenie kości. Są rzadkie, a u krytycznego pacjenta korzyść przeważa.</li>
+<li><b>BIG mocno dociskasz do kończyny.</b> Przy słabym docisku pistolet podskoczy: wkłucie będzie za płytkie albo igła odbije się od kości.</li>
+<li>BIG jest fabrycznie ustawiony na piszczel; przekręcenie końcówki zmienia ustawienie na kość ramienną. Dla dzieci jest osobny BIG z mniejszą energią i krótszą igłą.</li>
+<li>Przedłużkę wypełniasz solą wcześniej i leki podajesz przez nią, żeby nie ruszać igły. Aspiracja szpiku nie zawsze się udaje i nie jest konieczna; krew szpikową, jeśli się da, pobierasz od razu do badań.</li>
+<li>Mostek: tylko dedykowanym zestawem z wieloma małymi igłami. Ciekawostka: prowadzący nigdy go nie widział w użyciu.</li>
 <li>Według prowadzącego <b>wodorowęglanu sodu</b> nie podajesz IO (wysoka osmolarność, silnie zasadowy). Wytyczne ERC dopuszczają drogą IO każdy lek dożylny; na zaliczeniu odpowiadaj jak prowadzący.</li>
 </ul>
 </div>
@@ -1405,6 +1439,30 @@ select{width:auto}
 <li>Opatrunek; mandryn od razu do pojemnika twardościennego; dokumentujesz rozmiar, miejsce, godzinę, liczbę prób.</li>
 </ol>
 <p class="note">Częsty błąd na początku: jest flashback, a po soli ręka puchnie, bo igła przebiła żyłę na wylot. <b>Naciek</b> to wyciek płynu do tkanek wokół żyły.</p>
+</article>
+<article class="panel key">
+<h3>Ćwiczenia z wkłuć: uwagi prowadzącego</h3>
+<div class="io-cols">
+<div><h4>Przed wkłuciem</h4>
+<ul class="ul">
+<li>Stazę zakładasz najpierw, żeby żyły się wypełniły i dało się wybrać miejsce. Ma uciskać tylko żyły powierzchowne.</li>
+<li>Skórę odkażasz preparatem z co najmniej 70% alkoholu. Brak właściwego środka w karetce nie jest wytłumaczeniem.</li>
+<li><b>Dotknąłeś miejsca po dezynfekcji:</b> nie kłujesz w nie. Odkażasz od nowa albo wybierasz nowe miejsce.</li>
+<li>Strzykawkę z solą możesz przygotować wcześniej, ale tylko na czystym, zabezpieczonym miejscu (np. taca). Łóżko pacjenta nim nie jest.</li>
+<li>Pojemnik na ostre odpady opisujesz datą i godziną otwarcia. Nie zapychasz go zbędnym materiałem, np. strzykawką bez igły.</li>
+</ul></div>
+<div><h4>Wkłucie i po wkłuciu</h4>
+<ul class="ul">
+<li>Przy flashbacku <b>jednocześnie</b> wysuwasz mandryn i wsuwasz kaniulę. Kaniula jest giętka: gdy wyjmiesz mandryn za wcześnie, już jej nie wprowadzisz.</li>
+<li><b>Mandryn ma tylko dwa dozwolone miejsca:</b> w kaniuli albo w pojemniku na ostre. Nie odkładasz go i nigdy nie zakładasz na niego osłonki.</li>
+<li>Stazę poluzuj, zanim do końca wyjmiesz mandryn. Wypływ krwi z kaniuli tamujesz, uciskając żyłę <b>powyżej końca kaniuli</b>; ucisk nad samą kaniulą nic nie da.</li>
+<li>Opatrunek z plastra kładziesz tak, żeby jałowa poduszeczka była dokładnie nad miejscem wkłucia. Gdy plaster nie trzyma, możesz obandażować.</li>
+<li><b>Górny port</b> służy tylko do pierwszego podania lub przepłukania zaraz po założeniu, bo tylko wtedy jest na pewno jałowy. Kroplówki nim nie podłączysz. Później podajesz przez tylne wejście.</li>
+<li>Biały koreczek jest jednorazowy: po każdym otwarciu zakładasz nowy. Korki wielokrotnego użytku dezynfekujesz gazikiem przed każdym użyciem.</li>
+<li>Przy nabieraniu leku trzymaj nasadę igły, zdejmując osłonkę. Pęcherzyk powietrza łatwiej usuniesz, trzymając strzykawkę skośnie, końcówką do góry.</li>
+</ul></div>
+</div>
+<p class="note">Prowadzący opowiedział, że kiedyś zakłuł się przy podobnym błędzie i musiał brać leki antyretrowirusowe. Zakłucie oznacza profilaktykę poekspozycyjną, a na kontrakcie jej kosztów może nikt nie zwrócić, dlatego warto mieć dobre ubezpieczenie.</p>
 </article>
 </div>
 <div class="grid">
@@ -1709,6 +1767,333 @@ select{width:auto}
 </div>
 <nav class="wrap vfoot" data-foot="quiz"></nav>
 </section>
+<section class="view" id="krew" aria-labelledby="t-krew">
+<header class="vhead"><div class="wrap">
+<h2 id="t-krew">Krew i posiewy</h2>
+<p class="lead">Najgroźniejszy błąd przy próbce to pomyłka pacjenta albo probówki, nie samo wkłucie. Probówki opisujesz przy pacjencie, stazę zwalniasz przed wyjęciem igły, a przy posiewie pilnujesz kolejności butelek.</p>
+</div></header>
+<div class="wrap vbody">
+<article class="panel key">
+<h3>Droga próbki: od pacjenta do laboratorium</h3>
+<div class="chain2"><span class="part"><svg><use href="#p-pac"/></svg><span>Pacjent</span></span><i>→</i><span class="part"><svg><use href="#p-zlec"/></svg><span>Zlecenie</span></span><i>→</i><span class="part"><svg><use href="#p-tube"/></svg><span>Pobranie</span></span><i>→</i><span class="part"><svg><use href="#p-label"/></svg><span>Etykieta</span></span><i>→</i><span class="part"><svg><use href="#p-box"/></svg><span>Transport</span></span></div>
+<p>Próbkę oznaczasz <b>bezpośrednio przy pacjencie</b> i przypisujesz jej dwa identyfikatory zgodnie z procedurą.</p>
+<div class="ctl3"><div><b>Przed</b><span>Typ probówki, liczba posiewów, czas pobrania.</span></div><div><b>Podczas</b><span>Aseptyka i odpowiednia ilość materiału.</span></div><div><b>Po</b><span>Szczelność, czas i temperatura transportu według laboratorium.</span></div></div>
+</article>
+<article class="panel">
+<h3>Zestawy do pobierania krwi</h3>
+<div class="kits">
+<div class="kit"><svg><use href="#p-vac"/></svg><b>Igła prosta i zestaw próżniowy</b><span>Rutynowe pobranie krwi żylnej; uchwyt i probówki dobrane do zleconych badań.</span></div>
+<div class="kit"><svg><use href="#p-fly"/></svg><b>Igła motylkowa</b><span>Drobne i powierzchowne żyły, np. grzbiet dłoni; łatwiej ustabilizować igłę. Z zajęć: szczególnie u dzieci i przy trudnych żyłach.</span></div>
+<div class="kit"><svg><use href="#p-syr"/></svg><b>Strzykawka</b><span>Przy określonych trudnościach; krew do probówek przenosisz bezpiecznym adapterem. Z zajęć: np. na SOR, przy pobraniu z tętnicy.</span></div>
+<div class="kit"><svg><use href="#p-cap"/></svg><b>Kapilara i mikropojemnik</b><span>Badania, które dopuszczają krew włośniczkową; bardzo mało krwi, więc przydaje się u niemowląt.</span></div>
+</div>
+<div class="vs">
+<div><h4>System zamknięty (standard)</h4><p>Probówka próżniowa jest zamknięta membraną. Igła w adapterze ją przebija, a próżnia zasysa krew. Nie masz kontaktu z krwią.</p></div>
+<div><h4>System otwarty</h4><p>Krew kapie z igły do otwartej probówki. Spotkasz go rzadko.</p></div>
+</div>
+<p class="note">Kolory korków nie są jednolite: zależą od producenta, więc sprawdzasz je w procedurach danego laboratorium. Najczęściej pobierasz probówkę z EDTA na morfologię.</p>
+</article>
+<div class="grid">
+<article class="panel">
+<h3>Pobranie krwi żylnej</h3>
+<ul class="ul">
+<li><b>Cel:</b> próbka z możliwie małym ryzykiem hemolizy i błędnej identyfikacji.</li>
+<li><b>Wskazania:</b> zlecone badania; od nich zależy rodzaj materiału i probówek.</li>
+<li><b>Przeciwwskazania:</b> zakażenie, uraz lub obrzęk miejsca; przeciwwskazana kończyna; brak pewnej identyfikacji pacjenta.</li>
+<li><b>Sprzęt:</b> bezpieczny system próżniowy, probówki według laboratorium, staza, antyseptyk, rękawice, etykiety, pojemnik na ostre odpady.</li>
+</ul>
+</article>
+<article class="panel">
+<h3>Koniec pobrania: kroki 5–7</h3>
+<ol class="nsteps" style="counter-reset:n 4">
+<li><span><b>Zwolnij stazę przed usunięciem igły</b>, uciśnij miejsce gazikiem i zabezpiecz ostre narzędzia.</span></li>
+<li><span>Przy pacjencie opisz każdą probówkę, sprawdzając tożsamość i godzinę.</span></li>
+<li><span>Sprawdź stan pacjenta i wyślij próbkę w wymaganym czasie i warunkach.</span></li>
+</ol>
+<p><b>Ocena:</b> krwawienie, omdlenie, krwiak, stan miejsca. <b>Powikłania:</b> hemoliza, zły typ probówki, pomyłka identyfikacyjna, omdlenie.</p>
+<p class="note">Slajdu z krokami 1–4 nie było na zdjęciach.</p>
+</article>
+</div>
+<article class="panel key">
+<h3>Trzy pułapki z zajęć</h3>
+<div class="trap3">
+<div><b>Staza przed igłą</b><p>Gdy wyjmiesz igłę przy zaciśniętej stazie, żyły są dalej uciśnięte, a tętnica dalej tłoczy krew: miejsce krwawi i tworzy się krwiak.</p></div>
+<div><b>Staza a potas</b><p>Przy oznaczaniu potasu staza bywa niezalecana, bo zaciśnięta może fałszywie podwyższyć wynik. Sprawdzasz procedurę miejsca pracy.</p></div>
+<div><b>Opis od razu</b><p>Probówki opisujesz przy pacjencie zaraz po pobraniu, z godziną. Nie odkładasz ich, żeby opisać później.</p></div>
+</div>
+</article>
+<div class="grid">
+<article class="panel">
+<h3>Hemoliza</h3>
+<p><b>Hemoliza</b> to rozpad krwinek czerwonych w próbce. Uwolniona zawartość krwinek zafałszowuje morfologię, elektrolity (zwłaszcza potas) i inne parametry.</p>
+<ul class="ul">
+<li>Z zajęć: powstaje m.in. przy zbyt wolnym napełnianiu probówki.</li>
+<li>Przy krwi z palca sprzyja jej silne wyciskanie.</li>
+</ul>
+<p><b>Skojarzenie:</b> to jak przesyłka, w której pękły opakowania. Zawartość wymieszała się z resztą, więc odczyt w laboratorium nie odpowiada już temu, co było w organizmie.</p>
+</article>
+<article class="panel">
+<h3>Krew włośniczkowa i badania przyłóżkowe (POC)</h3>
+<p>Do badań, które ją dopuszczają: glikemii i wybranych szybkich testów.</p>
+<ol class="nsteps">
+<li><span>Miejsce zgodne z testem, zwykle <b>boczna część opuszki palca</b>.</span></li>
+<li><span>Higiena rąk, rękawice; oczyść i <b>dokładnie osusz skórę</b>.</span></li>
+<li><span>Jednorazowy nakłuwacz, nigdy u innego pacjenta.</span></li>
+<li><span>Pobierz <b>bez silnego wyciskania</b>: wyciskanie miesza krew z płynem tkankowym.</span></li>
+</ol>
+<p class="note">Z zajęć: przy scentralizowanym krążeniu (np. we wstrząsie) krew z opuszki może dać niewiarygodny wynik.</p>
+</article>
+</div>
+<article class="panel key">
+<h3>Posiew krwi: kolejność butelek</h3>
+<div class="bottles">
+<figure><figcaption><b>Zestaw skrzydełkowy („motylek”):</b> 1. tlenowa, 2. beztlenowa</figcaption><svg viewBox="0 0 300 160" role="img" aria-label="Zestaw skrzydełkowy: najpierw butelka tlenowa, potem beztlenowa"><g class="dev"><path d="M4 92H26"/><path d="M26 92 40 74 44 92 40 110Z"/><path d="M44 92H62L72 80H90"/><path d="M88 74H98V86H88Z"/></g><g fill="#cfe8f5"><rect x="50" y="89" width="5" height="5"/><rect x="62" y="82" width="5" height="5"/><rect x="76" y="77" width="5" height="5"/></g><text x="50" y="132" text-anchor="middle" fill="#cfb8a6" class="bs">powietrze</text><text x="50" y="146" text-anchor="middle" fill="#cfb8a6" class="bs">w drenie</text><g transform="translate(116 0)"><rect x="-2" y="2" width="22" height="22" fill="#ff7a1f" stroke="#1a0b05" stroke-width="2"/><text x="9" y="18" text-anchor="middle" fill="#1a0b05" class="bn">1</text><rect x="18" y="24" width="28" height="12" fill="#2f6fd6"/><rect x="22" y="36" width="20" height="10" fill="#8b949a"/><path d="M10 58 22 46H42L54 58V150H10Z" fill="#20262c" stroke="#8b949a" stroke-width="2"/><rect x="12" y="108" width="40" height="40" fill="#7a2a22"/><rect x="10" y="68" width="44" height="30" fill="#3fa7c9"/><text x="32" y="88" text-anchor="middle" fill="#10202a" class="bl">TLEN</text></g><path d="M180 104H214" stroke="#ff7a1f" stroke-width="4"/><path d="M214 96 226 104 214 112Z" fill="#ff7a1f"/><g transform="translate(232 0)"><rect x="-2" y="2" width="22" height="22" fill="#ff7a1f" stroke="#1a0b05" stroke-width="2"/><text x="9" y="18" text-anchor="middle" fill="#1a0b05" class="bn">2</text><rect x="18" y="24" width="28" height="12" fill="#e8861a"/><rect x="22" y="36" width="20" height="10" fill="#8b949a"/><path d="M10 58 22 46H42L54 58V150H10Z" fill="#20262c" stroke="#8b949a" stroke-width="2"/><rect x="12" y="108" width="40" height="40" fill="#7a2a22"/><rect x="10" y="68" width="44" height="30" fill="#e0522b"/><text x="32" y="88" text-anchor="middle" fill="#ffffff" class="bl">BEZ O₂</text></g></svg></figure>
+<figure><figcaption><b>Strzykawka:</b> zwykle 1. beztlenowa, 2. tlenowa</figcaption><svg viewBox="0 0 300 160" role="img" aria-label="Strzykawka: zwykle najpierw butelka beztlenowa, potem tlenowa"><rect x="18" y="84" width="40" height="16" fill="#7a2a22"/><g class="dev"><path d="M4 92H16"/><path d="M16 82H72V102H16Z"/><path d="M72 92H86 M86 78V106"/><path d="M28 82V90 M40 82V90 M52 82V90"/></g><text x="46" y="132" text-anchor="middle" fill="#cfb8a6" class="bs">bez powietrza</text><g transform="translate(116 0)"><rect x="-2" y="2" width="22" height="22" fill="#ff7a1f" stroke="#1a0b05" stroke-width="2"/><text x="9" y="18" text-anchor="middle" fill="#1a0b05" class="bn">1</text><rect x="18" y="24" width="28" height="12" fill="#e8861a"/><rect x="22" y="36" width="20" height="10" fill="#8b949a"/><path d="M10 58 22 46H42L54 58V150H10Z" fill="#20262c" stroke="#8b949a" stroke-width="2"/><rect x="12" y="108" width="40" height="40" fill="#7a2a22"/><rect x="10" y="68" width="44" height="30" fill="#e0522b"/><text x="32" y="88" text-anchor="middle" fill="#ffffff" class="bl">BEZ O₂</text></g><path d="M180 104H214" stroke="#ff7a1f" stroke-width="4"/><path d="M214 96 226 104 214 112Z" fill="#ff7a1f"/><g transform="translate(232 0)"><rect x="-2" y="2" width="22" height="22" fill="#ff7a1f" stroke="#1a0b05" stroke-width="2"/><text x="9" y="18" text-anchor="middle" fill="#1a0b05" class="bn">2</text><rect x="18" y="24" width="28" height="12" fill="#2f6fd6"/><rect x="22" y="36" width="20" height="10" fill="#8b949a"/><path d="M10 58 22 46H42L54 58V150H10Z" fill="#20262c" stroke="#8b949a" stroke-width="2"/><rect x="12" y="108" width="40" height="40" fill="#7a2a22"/><rect x="10" y="68" width="44" height="30" fill="#3fa7c9"/><text x="32" y="88" text-anchor="middle" fill="#10202a" class="bl">TLEN</text></g></svg></figure>
+</div>
+<p><b>Dlaczego:</b> w drenie motylka jest powietrze i trafia ono do pierwszej butelki, więc pierwsza musi być tlenowa. Powietrze w butelce beztlenowej daje fałszywy wynik, bo hodujesz w niej bakterie rosnące bez tlenu.</p>
+<p><b>Skojarzenie:</b> powietrze z drenu idzie tam, gdzie tlen nie przeszkadza, czyli do butelki tlenowej.</p>
+<p class="note">Przy małej objętości krwi albo innym systemie kolejność może być inna: sprawdzasz instrukcję zestawu i procedurę szpitala. Zawsze dezynfekujesz skórę i korki, pobierasz właściwą objętość i opisujesz każdą butelkę przy pacjencie.</p>
+</article>
+<article class="panel">
+<h3>Próbki mikrobiologiczne i toksykologiczne</h3>
+<p>Przy podejrzeniu zakażenia, sepsy albo zatrucia, według zlecenia i protokołu. Celem jest uniknięcie skażenia, utraty analitów i pomyłki.</p>
+<ol class="nsteps">
+<li><span>Potwierdź tożsamość, zlecenie i rodzaj badania; sprawdź zalecany typ pojemnika.</span></li>
+<li><span>Zastosuj technikę aseptyczną odpowiednią do miejsca pobrania.</span></li>
+<li><span>Przy posiewach krwi szczególnie zadbaj o <b>dezynfekcję skóry i korków butelek</b>.</span></li>
+<li><span>Nie dotykaj wnętrza jałowych pojemników i nie przelewaj materiału bez uzasadnienia.</span></li>
+</ol>
+<p class="note">Niejasny typ pojemnika, kolejność albo warunki pobrania: kontaktujesz się z laboratorium.</p>
+</article>
+</div>
+<nav class="wrap vfoot" data-foot="krew"></nav>
+</section>
+<section class="view" id="sondy" aria-labelledby="t-sondy">
+<header class="vhead"><div class="wrap">
+<h2 id="t-sondy">Zgłębnik NG i cewnik moczowy</h2>
+<p class="lead">Zgłębnika nie używasz bez potwierdzenia położenia: pH aspiratu 1–5,5 albo RTG. Balonu cewnika nie napełniasz bez swobodnego wypływu moczu. Obie procedury ćwiczysz na modelu, a w ZRM wykonujesz je na zlecenie lekarza.</p>
+</div></header>
+<div class="wrap vbody">
+<div class="grid">
+<article class="panel">
+<h3>Zgłębnik NG: orientacyjna długość</h3>
+<figure class="ngfig"><svg viewBox="0 0 300 280" role="img" aria-label="Sylwetka z przodu: linia od nosa do ucha i dalej do wyrostka mieczykowatego (NEX), przedłużona do połowy drogi między wyrostkiem a pępkiem (NEMU)">
+<g fill="#261b16" stroke="#ffd58c" stroke-opacity=".5" stroke-width="2" stroke-linejoin="miter">
+<path d="M132 18H168L178 32V58L168 72H132L122 58V32Z"/><path d="M178 40H185V56H178Z"/><path d="M140 72H160V84H140Z"/>
+<path d="M104 84H196L204 96 194 270H106L96 96Z"/></g>
+<path d="M150 40 145 52H155Z" fill="#3a2216" stroke="#ffd58c" stroke-opacity=".5"/>
+<g stroke="#cfb8a6" stroke-width="1"><path d="M92 48H143"/><path d="M158 150H210"/><path d="M156 182H210"/><path d="M156 218H210"/></g>
+<path d="M150 48H181L150 150" fill="none" stroke="#ff7a1f" stroke-width="3.5" stroke-linejoin="miter"/>
+<path d="M150 150V182" fill="none" stroke="#ffc35f" stroke-width="3.5" stroke-dasharray="7 5"/>
+<path d="M150 142 156 150 150 158 144 150Z" fill="#ff7a1f"/>
+<rect x="146" y="178" width="8" height="8" fill="#110b09" stroke="#ffc35f" stroke-width="2"/>
+<rect x="146" y="214" width="8" height="8" fill="#ffc35f"/>
+<g fill="#f6e8da"><text x="88" y="52" text-anchor="end">nos</text><text x="192" y="36">ucho</text>
+<text x="214" y="146">wyrostek</text><text x="214" y="161">mieczykowaty</text>
+<text x="214" y="180">połowa drogi</text><text x="214" y="194">do pępka</text><text x="214" y="222">pępek</text></g>
+<path d="M6 248H30" stroke="#ff7a1f" stroke-width="3.5"/><text x="36" y="252" fill="#f6e8da">NEX</text>
+<path d="M6 266H30" stroke="#ffc35f" stroke-width="3.5" stroke-dasharray="7 5"/><text x="36" y="270" fill="#f6e8da">NEMU</text>
+</svg></figure>
+<ul class="ul">
+<li><b>NEX:</b> nos → ucho → wyrostek mieczykowaty.</li>
+<li><b>NEMU:</b> nos → ucho → punkt w połowie między wyrostkiem mieczykowatym a pępkiem.</li>
+</ul>
+<p>Odczytujesz podziałkę na zgłębniku i ją zapamiętujesz. <b>Żadna z metod nie potwierdza położenia końcówki.</b></p>
+</article>
+<article class="panel key">
+<h3>Potwierdzenie położenia</h3>
+<figure class="phfig"><svg viewBox="0 0 360 116" role="img" aria-label="Skala pH od 0 do 14: zakres 1 do 5,5 oznacza treść żołądkową, powyżej 5,5 zgłębnika nie używasz"><rect x="14" y="46" width="332" height="24" fill="#1c1410" stroke="#000" stroke-width="2"/><rect x="37.7" y="46" width="106.7" height="24" fill="#ff7a1f"/><path d="M148.4 70 162.4 46" stroke="#5c4335" stroke-width="2"/><path d="M160.4 70 174.4 46" stroke="#5c4335" stroke-width="2"/><path d="M172.4 70 186.4 46" stroke="#5c4335" stroke-width="2"/><path d="M184.4 70 198.4 46" stroke="#5c4335" stroke-width="2"/><path d="M196.4 70 210.4 46" stroke="#5c4335" stroke-width="2"/><path d="M208.4 70 222.4 46" stroke="#5c4335" stroke-width="2"/><path d="M220.4 70 234.4 46" stroke="#5c4335" stroke-width="2"/><path d="M232.4 70 246.4 46" stroke="#5c4335" stroke-width="2"/><path d="M244.4 70 258.4 46" stroke="#5c4335" stroke-width="2"/><path d="M256.4 70 270.4 46" stroke="#5c4335" stroke-width="2"/><path d="M268.4 70 282.4 46" stroke="#5c4335" stroke-width="2"/><path d="M280.4 70 294.4 46" stroke="#5c4335" stroke-width="2"/><path d="M292.4 70 306.4 46" stroke="#5c4335" stroke-width="2"/><path d="M304.4 70 318.4 46" stroke="#5c4335" stroke-width="2"/><path d="M316.4 70 330.4 46" stroke="#5c4335" stroke-width="2"/><path d="M328.4 70 342.4 46" stroke="#5c4335" stroke-width="2"/><path d="M37.7 36V46 M144.4 36V46 M37.7 36H144.4" stroke="#ffc35f" stroke-width="2" fill="none"/><text x="91.1" y="28" text-anchor="middle" fill="#ffc35f" class="pb">1–5,5: żołądek</text><text x="245.2" y="28" text-anchor="middle" fill="#cfb8a6" class="pb">powyżej 5,5: nie używasz</text><path d="M14.0 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="14.0" y="90" text-anchor="middle" fill="#cfb8a6">0</text><path d="M37.7 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="37.7" y="90" text-anchor="middle" fill="#cfb8a6">1</text><path d="M61.4 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="61.4" y="90" text-anchor="middle" fill="#cfb8a6">2</text><path d="M85.1 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="85.1" y="90" text-anchor="middle" fill="#cfb8a6">3</text><path d="M108.9 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="108.9" y="90" text-anchor="middle" fill="#cfb8a6">4</text><path d="M132.6 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="132.6" y="90" text-anchor="middle" fill="#cfb8a6">5</text><path d="M156.3 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="156.3" y="90" text-anchor="middle" fill="#cfb8a6">6</text><path d="M180.0 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="180.0" y="90" text-anchor="middle" fill="#cfb8a6">7</text><path d="M203.7 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="203.7" y="90" text-anchor="middle" fill="#cfb8a6">8</text><path d="M227.4 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="227.4" y="90" text-anchor="middle" fill="#cfb8a6">9</text><path d="M251.1 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="251.1" y="90" text-anchor="middle" fill="#cfb8a6">10</text><path d="M274.9 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="274.9" y="90" text-anchor="middle" fill="#cfb8a6">11</text><path d="M298.6 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="298.6" y="90" text-anchor="middle" fill="#cfb8a6">12</text><path d="M322.3 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="322.3" y="90" text-anchor="middle" fill="#cfb8a6">13</text><path d="M346.0 70V76" stroke="#cfb8a6" stroke-width="1.5"/><text x="346.0" y="90" text-anchor="middle" fill="#cfb8a6">14</text><text x="180" y="110" text-anchor="middle" fill="#f6e8da">pH aspiratu</text></svg></figure>
+<ul class="ul">
+<li>Aspirujesz treść strzykawką i sprawdzasz pH paskiem: <b>pH 1–5,5</b> potwierdza żołądek.</li>
+<li>Alternatywa: RTG (albo USG) ocenione przez uprawnioną osobę.</li>
+<li><b>Nie testem osłuchowym</b> po podaniu powietrza: nie jest wiarygodny, a samo powietrze grozi urazem.</li>
+<li>Przed potwierdzeniem nie podajesz wody, leków ani pokarmu i nie przepłukujesz sondy.</li>
+</ul>
+<p class="note">Brak pewnego potwierdzenia = nie używasz zgłębnika. Lek albo pokarm w drogach oddechowych powoduje zachłystowe zapalenie płuc o ciężkim przebiegu.</p>
+</article>
+</div>
+<article class="panel">
+<h3>Zakładanie zgłębnika NG</h3>
+<p><b>Przeciwwskazania:</b> podejrzenie złamania podstawy czaszki, ciężki uraz twarzoczaszki, znana niedrożność albo uszkodzenie przełyku; inne według oceny lekarza. <b>Sprzęt:</b> zgłębnik z oznaczeniami długości, jałowy żel, rękawice, plaster, strzykawka do aspiracji, dostęp do RTG.</p>
+<div class="io-cols">
+<div><h4>Krok po kroku</h4>
+<ol class="nsteps">
+<li><span>Oceń drożność nozdrzy, wskazania, przeciwwskazania i ryzyko krwawienia; pozycja siedząca, jeśli bezpieczna.</span></li>
+<li><span>Oszacuj długość metodą zewnętrzną i oznacz ją.</span></li>
+<li><span>Zwilż albo posmaruj zgłębnik według instrukcji producenta; wprowadzaj delikatnie <b>po dnie jamy nosowej</b>.</span></li>
+<li><span>Kieruj do gardła i zachęć pacjenta do połykania; nie forsuj oporu.</span></li>
+<li><span><b>Przerwij</b> przy kaszlu, duszności, spadku SpO₂, silnym bólu albo oporze.</span></li>
+<li><span>Zabezpiecz sondę tymczasowo i przed pierwszym użyciem potwierdź położenie.</span></li>
+<li><span>Dokumentujesz wskazanie, rodzaj, drogę, długość zewnętrzną, metodę i wynik weryfikacji.</span></li>
+</ol>
+</div>
+<div><h4>Z zajęć</h4>
+<ul class="ul">
+<li>Zgłębnik zakłada się przez nos albo przez usta; w praktyce częściej przez nos: pacjent go nie przygryzie i jest mu wygodniej.</li>
+<li>Zalecany jest żel z lidokainą: znieczula miejscowo i działa jak lubrykant.</li>
+<li>Bez współpracy pacjenta (połykanie) założenie jest trudne; czasem trzeba kilku podejść.</li>
+<li>Test z wdmuchiwaniem powietrza zobaczysz jeszcze na SOR-ach, ale nie jest wiarygodny.</li>
+<li>Mocujesz plastrem do kaniul: dwa paski z obu stron przy nosie. Źle umocowany zgłębnik pacjent szybko sam usunie.</li>
+<li>Odleżyny i perforacja dotyczą głównie pacjentów długo hospitalizowanych.</li>
+</ul>
+</div>
+</div>
+</article>
+<article class="panel">
+<h3>Rodzaje cewników</h3>
+<div class="caths">
+<div class="cath"><h4>Foley 2-drożny</h4><svg viewBox="0 0 260 80" role="img" aria-label="Foley 2-drożny"><path d="M14 40H188" stroke="#e7b65a" stroke-width="7"/><rect x="22" y="37" width="6" height="6" fill="#1a0b05"/><ellipse cx="52" cy="40" rx="14" ry="10" fill="#f6e8da" fill-opacity=".16" stroke="#f6e8da" stroke-width="2"/><path d="M188 34 236 24V56L188 46Z" fill="#e7b65a"/><path d="M176 40 214 64" stroke="#e7b65a" stroke-width="5"/><rect x="210" y="60" width="18" height="10" fill="#e8861a"/></svg><ul class="ul">
+<li>2 kanały: odpływ moczu i napełnianie balonu</li>
+<li>Balon kotwiczący zwykle 5–10 ml</li>
+<li>Rutynowy, długotrwały drenaż pęcherza</li>
+</ul></div>
+<div class="cath"><h4>Foley 3-drożny</h4><svg viewBox="0 0 260 80" role="img" aria-label="Foley 3-drożny"><path d="M14 40H188" stroke="#e7b65a" stroke-width="7"/><rect x="22" y="37" width="6" height="6" fill="#1a0b05"/><ellipse cx="52" cy="40" rx="14" ry="10" fill="#f6e8da" fill-opacity=".16" stroke="#f6e8da" stroke-width="2"/><path d="M188 34 236 24V56L188 46Z" fill="#e7b65a"/><path d="M176 40 214 64" stroke="#e7b65a" stroke-width="5"/><rect x="210" y="60" width="18" height="10" fill="#e8861a"/><path d="M164 40 194 72" stroke="#e7b65a" stroke-width="5"/><rect x="186" y="70" width="16" height="9" fill="#2f6fd6"/></svg><ul class="ul">
+<li>3 kanały: odpływ, balon i płukanie (irygacja)</li>
+<li>Krwiomocz, stan po zabiegach urologicznych</li>
+<li>Z zajęć: głównie na oddziałach do stałego płukania; w karetce rzadko</li>
+</ul></div>
+<div class="cath"><h4>Tiemann (Coudé)</h4><svg viewBox="0 0 260 80" role="img" aria-label="Tiemann (Coudé)"><path d="M36 40H188" stroke="#d9dfe3" stroke-width="7"/><path d="M38 40H22L10 28" fill="none" stroke="#d9dfe3" stroke-width="7" stroke-linejoin="miter"/><rect x="24" y="37" width="6" height="6" fill="#1a0b05"/><ellipse cx="52" cy="40" rx="14" ry="10" fill="#f6e8da" fill-opacity=".16" stroke="#f6e8da" stroke-width="2"/><path d="M188 34 236 24V56L188 46Z" fill="#d9dfe3"/><path d="M176 40 214 64" stroke="#d9dfe3" stroke-width="5"/><rect x="210" y="60" width="18" height="10" fill="#e8861a"/></svg><ul class="ul">
+<li>Zagięta, wyprofilowana końcówka</li>
+<li>Utrudnione wprowadzenie: przerost prostaty, zwężenie cewki</li>
+<li>Zwykle 2-drożny, z balonem</li>
+</ul></div>
+<div class="cath"><h4>Nelaton</h4><svg viewBox="0 0 260 80" role="img" aria-label="Nelaton"><path d="M14 40H188" stroke="#d9dfe3" stroke-width="7"/><rect x="22" y="37" width="6" height="6" fill="#1a0b05"/><path d="M188 34 236 24V56L188 46Z" fill="#3aa655"/></svg><ul class="ul">
+<li>Jednorazowy, bez balonu, 1 kanał</li>
+<li>Krótkotrwałe, przerywane cewnikowanie</li>
+<li>Opróżnienie pęcherza, pobranie próbki moczu</li>
+</ul></div>
+</div>
+<p class="note">Z zajęć: cewniki silikonowe i pokrywane srebrem mogą zostać nawet do 6 tygodni; czas utrzymania podaje producent. Na intensywnej terapii używa się też cewników Foleya z czujnikiem temperatury głębokiej.</p>
+</article>
+<article class="panel">
+<h3>Rozmiar cewnika: średnica zewnętrzna w Fr</h3>
+<p>Rozmiar cewnika podajesz w Fr (French): im większa liczba, tym grubszy cewnik.</p>
+<div class="frs">
+<div class="fr"><span class="ic sm"><svg><use href="#k-woman"/></svg></span><span>Dorosła kobieta</span><b>12–14 Fr</b></div>
+<div class="fr"><span class="ic sm"><svg><use href="#k-man"/></svg></span><span>Dorosły mężczyzna</span><b>14–16 Fr</b></div>
+<div class="fr"><span class="ic sm"><svg><use href="#k-drop"/></svg></span><span>Krwiomocz, płukanie</span><b>18–22 Fr</b></div>
+<div class="fr"><span class="ic sm"><svg><use href="#k-kids"/></svg></span><span>Dziecko</span><b>mniejszy</b></div>
+</div>
+<p>U dzieci rozmiar zależy od wieku i budowy. Wybierasz <b>możliwie najmniejszy skuteczny</b> rozmiar i typ dopasowany do celu. Objętość balonu jest podana na opakowaniu i na samym cewniku, np. 14 Fr: 10 ml, a 3-drożny 20 Fr ze slajdu: 30 ml.</p>
+</article>
+<article class="panel key">
+<h3>Cewnikowanie krok po kroku</h3>
+<p>Na wejściu: wskazanie i alternatywy, intymność, zgoda, alergia na lateks, higiena rąk, jałowe pole (cewnik, żel, gaziki, drenaż na jałowym obłożeniu). Praca aseptyczna i rękawice jałowe to elementy krytyczne.</p>
+<div class="io-cols">
+<div><h4>Krok po kroku</h4>
+<ol class="nsteps">
+<li><span>Przygotuj sprzęt i ułóż pacjenta, zapewniając intymność; pracuj aseptycznie, w rękawicach jałowych.</span></li>
+<li><span>Oczyść okolicę ujścia cewki zgodnie z zasadami aseptyki.</span></li>
+<li><span>Nałóż jednorazowy żel i wprowadź cewnik delikatnie, bez forsowania.</span></li>
+<li><span>Poczekaj na <b>swobodny wypływ moczu</b>, potem wsuń cewnik dalej.</span></li>
+<li><span><b>Napełnij balon</b> objętością i roztworem według instrukcji producenta; przy bólu albo oporze natychmiast przerywasz.</span></li>
+<li><span>Podłącz albo zachowaj sterylny zamknięty system; zamocuj cewnik bez naciągania.</span></li>
+<li><span>Worek umieść poniżej poziomu pęcherza, nad podłogą, bez zagięcia drenu.</span></li>
+</ol>
+</div>
+<div><h4>Z zajęć</h4>
+<ul class="ul">
+<li><b>Balon wypełniasz jałową wodą do iniekcji, nie solą fizjologiczną.</b> Sól może wykrystalizować i zatkać kanał balonu; wtedy balonu nie da się opróżnić i cewnika nie usuniesz normalnie.</li>
+<li>Przed napełnieniem wsuwasz cewnik głębiej, żeby balon na pewno był w pęcherzu. Balon napełniony w cewce to silny ból i uraz.</li>
+<li>Żel z lidokainą działa na śluzówce szybko, w odróżnieniu od skóry.</li>
+<li>Mocz do badania najlepiej pobrać od razu po założeniu, bo jest jałowy. Później nie z worka; niektóre cewniki mają miejsce do nakłucia igłą, ale sprawdzasz to u producenta.</li>
+<li>Błędy aseptyki dają zakażenia dróg moczowych, które mogą prowadzić do urosepsy.</li>
+</ul>
+</div>
+</div>
+</article>
+<div class="grid">
+<article class="panel">
+<h3>Zamknięty system drenażu</h3>
+<figure class="sysfig"><svg viewBox="0 0 360 232" role="img" aria-label="Zamknięty system: pęcherz połączony drenem przez łącze zamknięte z workiem, który wisi poniżej poziomu pęcherza i nad podłogą">
+<rect x="30" y="30" width="110" height="64" fill="#261b16" stroke="#ffc35f" stroke-width="2.5"/><text x="85" y="67" text-anchor="middle" fill="#f6e8da">PĘCHERZ</text>
+<path d="M20 94H340" stroke="#cfb8a6" stroke-width="1.5" stroke-dasharray="6 5"/><text x="24" y="112" fill="#cfb8a6">poziom pęcherza</text>
+<path d="M140 62H250V150" fill="none" stroke="#5ad1d6" stroke-width="4" stroke-linejoin="miter"/>
+<rect x="243" y="55" width="14" height="14" fill="#ffc35f"/><text x="262" y="48" fill="#ffc35f">łącze zamknięte</text>
+<path d="M243 118 250 130 257 118Z" fill="#5ad1d6"/>
+<rect x="210" y="150" width="80" height="50" fill="#3a2a1f" stroke="#ffc35f" stroke-width="2.5"/><rect x="212" y="176" width="76" height="22" fill="#e8c24a" fill-opacity=".75"/>
+<text x="250" y="168" text-anchor="middle" fill="#f6e8da">WOREK</text>
+<path d="M10 222H350" stroke="#f6e8da" stroke-width="3"/><text x="20" y="214" fill="#f6e8da">podłoga: worek jej nie dotyka</text>
+</svg></figure>
+<ul class="ul">
+<li><b>Aseptyka:</b> jałowe założenie i żadnego przypadkowego otwierania układu.</li>
+<li><b>Nie na podłodze:</b> worek poniżej poziomu pęcherza, bez dotykania podłogi i bez zagięcia drenu.</li>
+<li><b>Balon:</b> dopiero po pewnym wejściu cewnika do pęcherza.</li>
+</ul>
+</article>
+<article class="panel">
+<h3>Kiedy nie i co może pójść źle</h3>
+<p><b>Przeciwwskazania:</b> podejrzenie urazu cewki moczowej (np. krew w ujściu cewki po urazie miednicy), istotny opór, brak wskazania: wtedy eskalujesz.</p>
+<p><b>Powikłania:</b> uraz cewki, fałszywa droga, zakażenie układu moczowego związane z cewnikiem (CAUTI), napełnienie balonu w cewce.</p>
+<p><b>Ocena:</b> diureza, barwa moczu, ból, krwawienie, drożność, cechy zakażenia. <b>Dokumentacja:</b> wskazanie, rodzaj i rozmiar, data, technika, ilość i charakter moczu, powikłania.</p>
+</article>
+</div>
+</div>
+<nav class="wrap vfoot" data-foot="sondy"></nav>
+</section>
+<section class="view" id="symulacje" aria-labelledby="t-symulacje">
+<header class="vhead"><div class="wrap">
+<h2 id="t-symulacje">Symulacje, opatrunek i kompetencje</h2>
+<p class="lead">Każda scenka ma trzy zadania i jeden błąd krytyczny, który przerywa zaliczenie. Przeczytaj przypadek, ułóż plan w głowie, dopiero potem odkryj zadania.</p>
+</div></header>
+<div class="wrap vbody">
+<article class="panel key">
+<h3>Przypadki do symulacji</h3>
+<details class="case sim"><summary><b>1. Duszność, SpO₂ 86%.</b> Pacjent 68 lat, znana POChP, przytomny, RR 28/min, SpO₂ 86%.</summary><div class="simb"><ol class="nsteps">
+<li><span>ABCDE, ocena pracy oddechowej, RR, BP, HR i osłuchiwanie.</span></li>
+<li><span>Rozważ kontrolowaną tlenoterapię z celem zwykle <b>88–92%</b>, do czasu gazometrii.</span></li>
+<li><span>Obserwuj trend SpO₂, świadomość i pracę oddechową; nie opóźniaj bardziej zaawansowanego wsparcia oddychania.</span></li>
+</ol><p class="crit"><b>Błąd krytyczny:</b> tlen podawany bez ograniczeń, bez monitorowania i bez oceny ryzyka hiperkapnii.</p><p class="note">Z zajęć: pacjent z POChP jest przyzwyczajony do niższej saturacji. Tlen bez ograniczeń, np. 15 l/min przez maskę z rezerwuarem, może go gwałtownie pogorszyć. Nieprzytomny nie powie, że jest gorzej, więc obserwujesz skutki tlenoterapii i na nie reagujesz.</p></div></details>
+<details class="case sim"><summary><b>2. Omdlenie podczas pobrania krwi.</b> Pacjent 23 lata, przy wkłuciu mówi o mdłościach i blednie.</summary><div class="simb"><ol class="nsteps">
+<li><span>Przerwij procedurę, zabezpiecz ostrze, ułóż pacjenta bezpiecznie i oceniaj ABCDE.</span></li>
+<li><span>Sprawdź BP, HR, glikemię, oddech i stan neurologiczny, zależnie od sytuacji.</span></li>
+<li><span>Opisz incydent, konieczność ponownego pobrania i zgodę pacjenta.</span></li>
+</ol><p class="crit"><b>Błąd krytyczny:</b> pozostawienie igły w żyle albo niezabezpieczony pacjent, który traci przytomność.</p></div></details>
+<details class="case sim"><summary><b>3. Jest flashback, ale płukanie boli.</b> Kaniula IV: po podłączeniu pacjent zgłasza ból, pojawia się obrzęk.</summary><div class="simb"><ol class="nsteps">
+<li><span>Zatrzymaj podawanie przez ten dostęp i oceń miejsce wkłucia.</span></li>
+<li><span>Podejrzewaj wynaczynienie albo naciek; postępowanie zależy od podanego preparatu.</span></li>
+<li><span>Zapewnij inny dostęp, dokumentuj i obserwuj tkanki.</span></li>
+</ol><p class="crit"><b>Błąd krytyczny:</b> kontynuowanie wlewu mimo bólu i narastającego obrzęku.</p></div></details>
+</article>
+<article class="panel" id="wejsciowka">
+<h3>Wejściówka z 5.12: tematy i błędy</h3>
+<p>Wejściówka sprawdzała materiał z zajęć 1 i 2. Prowadzący omówił, gdzie grupa traciła punkty.</p>
+<ul class="wej">
+<li><span><b>GCS na przypadku</b> (45 lat, po upadku): oczy na głos E3, zorientowany V5, na ból sięga do miejsca ucisku M5 = 13. Sięganie do bólu to M5, cofnięcie kończyny M4.</span><a href="#gcs">GCS →</a></li>
+<li><span><b>Elektroda a odprowadzenie:</b> „10 elektrod i 12 odprowadzeń” to liczby, nie różnica. Odprowadzenie to zapis różnicy potencjałów między elektrodami.</span><a href="#ekg">EKG →</a></li>
+<li><span><b>Kapnometria a kapnografia:</b> wynik liczbowy EtCO₂ a krzywa.</span><a href="#kapno">Kapnografia →</a></li>
+<li><span><b>Nazwy urządzeń tlenowych:</b> kaniula donosowa (nie „wąsy”), maska prosta, maska z rezerwuarem.</span><a href="#tlen">Tlen →</a></li>
+<li><span><b>Miejsce IM w pośladek:</b> zaliczona każda metoda z literatury, także podział na cztery części; metoda spoza literatury nie.</span><a href="#iniekcje">Iniekcje →</a></li>
+<li><span><b>EJV to dostęp obwodowy,</b> nie centralny. Część grupy napisała „centralny”, choć prowadzący mocno to podkreślał.</span><a href="#dostepy">Dostępy →</a></li>
+</ul>
+</article>
+<div class="grid">
+<article class="panel">
+<h3>Opatrunek: warstwy i kontrola dystalna</h3>
+<figure class="dressfig"><svg viewBox="0 0 360 190" role="img" aria-label="Warstwy opatrunku od dołu: rana i tkanki, warstwa nieprzylegająca, opatrunek chłonny, bandaż lub mocowanie">
+<rect x="20" y="10" width="320" height="36" fill="#4a6fb0"/><text x="180" y="33" text-anchor="middle" fill="#ffffff">BANDAŻ / MOCOWANIE</text>
+<rect x="34" y="52" width="292" height="36" fill="#efece6"/><text x="180" y="75" text-anchor="middle" fill="#1a0b05">OPATRUNEK CHŁONNY</text>
+<rect x="48" y="94" width="264" height="36" fill="#5ad1d6"/><text x="180" y="117" text-anchor="middle" fill="#1a0b05">WARSTWA NIEPRZYLEGAJĄCA</text>
+<rect x="20" y="136" width="320" height="40" fill="#d9a0a8"/><text x="180" y="161" text-anchor="middle" fill="#1a0b05">RANA / TKANKI</text>
+</svg></figure>
+<p>Opatrunek chroni tkankę, ale nie może zamknąć zakażenia ani niedokrwić kończyny. Materiały dobierasz do typu rany i ilości wysięku.</p>
+<div class="ctl3"><div><b>Przed</b><span>Tętno obwodowe, czucie, ruch i ukrwienie.</span></div><div><b>W trakcie</b><span>Uciskasz tylko tyle, ile wymaga sytuacja; bez niedokrwienia.</span></div><div><b>Po</b><span>Ponowna ocena krążenia obwodowego, bólu i krwawienia.</span></div></div>
+</article>
+<article class="panel">
+<h3>Kompetencje ratownika a procedura</h3>
+<p>Rozporządzenie <b>Dz.U. 2025 poz. 576</b> rozróżnia czynności, które ratownik wykonuje samodzielnie, i te wykonywane na zlecenie lekarza.</p>
+<div class="comp4">
+<div><b>Przed zabiegiem</b>Sprawdzasz katalog czynności i warunki organizacyjne świadczenia.</div>
+<div><b>NG i cewnik</b>Nauka na modelu; w ZRM na zlecenie i pod nadzorem lekarza, zgodnie z wykazem MZ.</div>
+<div><b>Urządzenie</b>Przestrzegasz instrukcji producenta i SOP (standardowej procedury operacyjnej).</div>
+<div><b>Ryzyko</b>Nawet czynność formalnie dopuszczalna wymaga realnej kompetencji i bezpiecznych warunków.</div>
+</div>
+<p class="note">Z zajęć: cewnikowanie tylko na zlecenie lekarza, choć w praktyce bywa inaczej. Przykład: przy obrzęku płuc lek moczopędny nie zadziała, gdy pęcherz jest niedrożny, a mimo to podstawa prawna jest jednoznaczna. Ratownik, który jest też pielęgniarzem, może wykonać zabieg w ramach zawodu pielęgniarki.</p>
+</article>
+</div>
+</div>
+<nav class="wrap vfoot" data-foot="symulacje"></nav>
+</section>
 
 <style>
 #ecg text{font:700 14px Inter,system-ui,sans-serif;fill:#6a2a10;paint-order:stroke;stroke:#f8e6d4;stroke-width:4px;stroke-linejoin:round}
@@ -1859,6 +2244,69 @@ input[type=text]:focus,input[type=search]:focus,select:focus{border-color:var(--
 .io-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin-top:8px}
 .io-cols h4{margin:0 0 10px}
 @media(max-width:760px){.io-grid,.io-cols{grid-template-columns:minmax(0,1fr)}.io-fig{max-width:190px;margin:0 auto}}
+/* class 3: blood, tubes and catheters, simulations */
+#im-miejsca,#wejsciowka{scroll-margin-top:84px}
+.zgrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.zp.c{background:var(--ember);border-color:var(--ember);color:var(--onsky)}
+.sites{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:860px){.sites{grid-template-columns:minmax(0,1fr)}}
+.kits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
+@media(max-width:900px){.kits{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.kits{grid-template-columns:minmax(0,1fr)}}
+.kit{background:var(--slab2);border:2px solid var(--edge);padding:12px;display:grid;gap:6px;align-content:start}
+.kit svg{width:56px;height:56px;fill:none;stroke:var(--ember);stroke-width:2.4;stroke-linecap:square;stroke-linejoin:miter}
+.kit b{font:600 18px/1.2 Oswald,"Arial Narrow",sans-serif}
+.kit span{font-size:14px;color:var(--mute);line-height:1.45}
+.ctl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+@media(max-width:640px){.ctl3{grid-template-columns:minmax(0,1fr)}}
+.ctl3>div{background:var(--slab2);border:2px solid var(--edge);padding:10px 12px;display:grid;gap:4px;align-content:start}
+.ctl3 b{font:600 14px/1.2 Oswald,"Arial Narrow",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--ember)}
+.ctl3 span{font-size:15px;line-height:1.45}
+.trap3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.trap3{grid-template-columns:minmax(0,1fr)}}
+.trap3>div{background:var(--slab2);border:2px solid var(--edge);padding:12px}
+.trap3 b{display:block;font:600 19px/1.2 Oswald,"Arial Narrow",sans-serif;color:var(--ember);margin-bottom:6px}
+.trap3 p{margin:0}
+.bottles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:6px 0 12px}
+@media(max-width:700px){.bottles{grid-template-columns:minmax(0,1fr)}}
+.bottles figure{margin:0;background:var(--slab2);border:2px solid var(--edge);padding:10px 12px}
+.bottles figcaption{font-size:15px;margin-bottom:6px}
+.bottles svg{display:block;width:100%;max-width:380px;height:auto;margin:0 auto}
+.bottles .dev{fill:none;stroke:var(--ember);stroke-width:2.6;stroke-linecap:square;stroke-linejoin:miter}
+.bottles text.bn{font:700 14px Oswald,"Arial Narrow",sans-serif}
+.bottles text.bl{font:700 11px Inter,system-ui,sans-serif}
+.bottles text.bs{font:600 11px Inter,system-ui,sans-serif}
+.ngfig,.phfig,.sysfig,.dressfig{margin:0 0 10px}
+.ngfig svg,.phfig svg,.sysfig svg,.dressfig svg{display:block;width:100%;height:auto}
+.ngfig svg{max-width:330px;margin:0 auto}
+.sysfig svg,.dressfig svg{max-width:420px;margin:0 auto}
+.ngfig text,.sysfig text,.phfig text,.dressfig text{font:600 12px Inter,system-ui,sans-serif}
+.phfig text.pb{font-size:13px;font-weight:700}
+.phfig svg{max-width:440px;margin:0 auto}
+.dressfig text{font-weight:700;letter-spacing:.04em}
+.caths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.caths{grid-template-columns:minmax(0,1fr)}}
+.cath{background:var(--slab2);border:2px solid var(--edge);padding:12px}
+.cath h4{margin:0 0 6px}
+.cath svg{display:block;width:100%;max-width:300px;height:auto;margin:4px 0 8px}
+.cath .ul{margin:0}
+.frs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:10px}
+@media(max-width:760px){.frs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fr{background:var(--slab2);border:2px solid var(--edge);padding:12px;display:grid;gap:6px;justify-items:start;align-content:start}
+.fr b{font:700 clamp(24px,3.2vw,32px)/1 Oswald,"Arial Narrow",sans-serif;color:var(--ember)}
+.fr span{font-size:14px;color:var(--mute)}
+.case.sim summary::after{content:"Pokaż zadania"}
+.case.sim[open] summary::after{content:"Ukryj zadania"}
+.simb{padding:4px 14px 12px}
+.crit{border-left:4px solid var(--lava);padding:6px 10px;background:color-mix(in srgb,var(--lava) 12%,transparent)}
+.comp4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0}
+@media(max-width:640px){.comp4{grid-template-columns:minmax(0,1fr)}}
+.comp4>div{background:var(--slab2);border:2px solid var(--edge);padding:10px 12px;font-size:15px;line-height:1.45}
+.comp4 b{display:block;font:600 17px/1.2 Oswald,"Arial Narrow",sans-serif;color:var(--ember);margin-bottom:4px}
+.wej{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.wej li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--slab2);border:2px solid var(--edge);padding:10px 12px}
+.wej a{white-space:nowrap;font-weight:600}
+@media(max-width:520px){.wej li{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="tt" id="tt" role="tooltip" hidden><span class="tt-k" id="tt-k"></span><b id="tt-n"></b><p id="tt-o"></p><a href="#slowniczek" id="tt-a">Zobacz w słowniczku →</a></div>
 <script>
@@ -1868,7 +2316,7 @@ const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const fmt=(x,d=2)=>Number(x).toLocaleString('pl-PL',{maximumFractionDigits:d});
 const num=v=>{const n=parseFloat(String(v).replace(',','.').replace(/\s/g,''));return Number.isFinite(n)?n:NaN;};
 
-const SECS=[['sample','SAMPLE'],['gcs','AVPU i GCS'],['abcde','ABCDE'],['ekg','EKG'],['kapno','Kapnografia'],['normy','Parametry i pomiary'],['tlen','Tlenoterapia'],['bvm','Wentylacja BVM'],['leki','Leki i dawki'],['iniekcje','Iniekcje'],['dostepy','Dostępy naczyniowe'],['pozycje','Pozycje i transfer'],['aseptyka','Aseptyka'],['zasady','Zasady i zaliczenie'],['slowniczek','Słowniczek'],['quiz','Sprawdź się']];
+const SECS=[['sample','SAMPLE'],['gcs','AVPU i GCS'],['abcde','ABCDE'],['ekg','EKG'],['kapno','Kapnografia'],['normy','Parametry i pomiary'],['tlen','Tlenoterapia'],['bvm','Wentylacja BVM'],['leki','Leki i dawki'],['iniekcje','Iniekcje'],['dostepy','Dostępy naczyniowe'],['krew','Krew i posiewy'],['sondy','Zgłębnik i cewnik'],['pozycje','Pozycje i transfer'],['aseptyka','Aseptyka'],['zasady','Zasady i zaliczenie'],['symulacje','Symulacje i prawo'],['slowniczek','Słowniczek'],['quiz','Sprawdź się']];
 const NAME=Object.fromEntries(SECS);
 const eh=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
@@ -1896,7 +2344,7 @@ const GL=[
 {n:'Odstęp',k:'EKG',s:'ekg',o:'Załamek razem z odcinkiem, który po nim następuje, np. odstęp PQ = załamek P + odcinek PQ.',t:['odstęp*']},
 {n:'Punkt J',k:'EKG',s:'ekg',o:'Miejsce, w którym kończy się zespół QRS i zaczyna odcinek ST.',t:['punkt* J']},
 {n:'QTc',k:'EKG',s:'ekg',o:'Odstęp QT skorygowany do częstości rytmu, bo przy szybszym tętnie QT się skraca. Pozwala porównywać QT niezależnie od tętna.',t:['=QTc']},
-{n:'Cecha',k:'EKG',s:'ekg',o:'Ustawienie czułości aparatu EKG; standardowo 10 mm/mV, czyli 1 mV daje wychylenie 10 mm.',t:['~cech[aęy]']},
+{n:'Cecha',k:'EKG',s:'ekg',o:'Ustawienie czułości aparatu EKG; standardowo 10 mm/mV, czyli 1 mV daje wychylenie 10 mm.',t:['~cech[aęy](?! zakaż)']},
 {n:'Przesuw papieru',k:'EKG',s:'ekg',o:'Prędkość przesuwu zapisu; standardowo 25 mm/s, więc 1 mm odpowiada 0,04 s.',t:['przesuw','przesuwu']},
 {n:'Artefakt',k:'EKG',s:'ekg',o:'Zakłócenie zapisu, które nie pochodzi z serca: ruch, drżenie mięśni, słaby kontakt elektrody.',t:['artefakt*']},
 {n:'Miarowość rytmu',k:'EKG',s:'ekg',o:'Rytm miarowy ma równe odstępy R–R. Przy niemiarowym (np. migotanie przedsionków) odstępy są różne, więc tętno liczysz z dłuższego fragmentu zapisu.',t:['miarow*','niemiarow*']},
@@ -2019,6 +2467,42 @@ const GL=[
 {n:'Zespół ciasnoty przedziałów',k:'Iniekcje i anatomia',s:'iniekcje',o:'Wzrost ciśnienia w zamkniętym przedziale powięziowym kończyny, np. przez wyciek płynu; uciska naczynia i nerwy, grozi martwicą mięśni.',t:['zesp* ciasnot*']},
 {n:'Worek ciśnieniowy',k:'Iniekcje i anatomia',s:'iniekcje',o:'Pompowany mankiet zakładany na worek z płynem; wymusza szybszy przepływ, np. przy dostępie doszpikowym.',t:['wor* ciśnieniow*']},
 {n:'Lidokaina',k:'Leki',s:'iniekcje',o:'Lek znieczulający miejscowo. U przytomnego pacjenta podawany przez igłę IO przed przepłukaniem, bo przepłukanie szpiku boli; dawka według protokołu.',t:['lidokain*']},
+{n:'Hemoliza',k:'Krew i próbki',s:'krew',o:'Rozpad krwinek czerwonych w próbce krwi; zafałszowuje m.in. potas i morfologię.',t:['hemoliz*']},
+{n:'Posiew krwi',k:'Krew i próbki',s:'krew',o:'Pobranie krwi do butelek z podłożem, w których laboratorium hoduje bakterie, żeby wykryć zakażenie krwi i dobrać antybiotyk.',t:['posiew*']},
+{n:'Butelka tlenowa i beztlenowa',k:'Krew i próbki',s:'krew',o:'Dwie butelki zestawu do posiewu: w tlenowej rosną bakterie potrzebujące tlenu, w beztlenowej te, które rosną bez niego. Powietrze nie może trafić do beztlenowej.',t:['beztlenow*','butel* tlenow*']},
+{n:'System zamknięty (próżniowy)',k:'Krew i próbki',s:'krew',o:'Pobieranie krwi do probówek z podciśnieniem, zamkniętych membraną: igła w adapterze przebija membranę, a próżnia zasysa krew bez kontaktu z nią.',t:['system* zamknię*','próżniow*']},
+{n:'EDTA',k:'Krew i próbki',s:'krew',o:'Substancja przeciwkrzepliwa w probówce do morfologii; wiąże wapń, więc krew nie krzepnie.',t:['=EDTA']},
+{n:'POC (point-of-care)',k:'Krew i próbki',s:'krew',o:'Badanie przyłóżkowe: wynik uzyskujesz przy pacjencie, np. glukometrem, bez wysyłania próbki do laboratorium.',t:['=POC','przyłóżkow*']},
+{n:'Nakłuwacz',k:'Krew i próbki',s:'krew',o:'Jednorazowe urządzenie do nakłucia opuszki palca, z ostrzem, które samo się chowa.',t:['nakłuwacz*']},
+{n:'Analit',k:'Krew i próbki',s:'krew',o:'Substancja oznaczana w próbce, np. potas, glukoza albo lek.',t:['analit*']},
+{n:'Zakażenie krzyżowe',k:'Krew i próbki',s:'krew',o:'Przeniesienie drobnoustrojów z jednego pacjenta na drugiego, np. przez wspólny nakłuwacz albo nieumyte ręce.',t:['zakażeni* krzyżow*']},
+{n:'Zgłębnik nosowo-żołądkowy (NG)',k:'Zgłębniki i cewniki',s:'sondy',o:'Rurka wprowadzana przez nos (rzadziej przez usta) do żołądka, np. do odbarczenia albo żywienia.',t:['zgłębni*','=NG']},
+{n:'NEX i NEMU',k:'Zgłębniki i cewniki',s:'sondy',o:'Orientacyjny pomiar długości zgłębnika: nos–ucho–wyrostek mieczykowaty (NEX) albo nos–ucho–połowa drogi do pępka (NEMU). Nie potwierdzają położenia.',t:['=NEX','=NEMU']},
+{n:'Wyrostek mieczykowaty',k:'Zgłębniki i cewniki',s:'sondy',o:'Dolny, najmniejszy koniec mostka; wyczuwalny w dołku pod mostkiem.',t:['wyrost* mieczykowat*']},
+{n:'Aspirat',k:'Zgłębniki i cewniki',s:'sondy',o:'Treść zassana strzykawką przez zgłębnik; jej pH sprawdza się paskiem.',t:['aspirat*']},
+{n:'pH',k:'Zgłębniki i cewniki',s:'sondy',o:'Miara kwasowości: im niższe, tym bardziej kwaśne. Treść żołądka jest kwaśna, dlatego pH 1–5,5 potwierdza położenie zgłębnika.',t:['=pH']},
+{n:'Cewnik Foleya',k:'Zgłębniki i cewniki',s:'sondy',o:'Cewnik z balonem utrzymującym go w pęcherzu: 2-drożny (odpływ i balon) albo 3-drożny (także płukanie).',t:['foley*']},
+{n:'Cewnik Tiemanna',k:'Zgłębniki i cewniki',s:'sondy',o:'Cewnik z zagiętą, wyprofilowaną końcówką (Coudé), która ułatwia wprowadzenie, np. przy przeroście prostaty.',t:['tiemann*','=Coudé']},
+{n:'Cewnik Nelatona',k:'Zgłębniki i cewniki',s:'sondy',o:'Prosty cewnik bez balonu do jednorazowego opróżnienia pęcherza albo pobrania próbki moczu.',t:['nelaton*']},
+{n:'Fr (French)',k:'Zgłębniki i cewniki',s:'sondy',o:'Jednostka średnicy zewnętrznej cewnika: 1 Fr = 1/3 mm, więc 18 Fr to 6 mm. Im większa liczba, tym grubszy cewnik, odwrotnie niż G przy kaniulach.',t:['=Fr']},
+{n:'Retencja moczu',k:'Zgłębniki i cewniki',s:'sondy',o:'Zatrzymanie moczu w pęcherzu: pacjent nie może go oddać mimo wypełnionego pęcherza.',t:['retencj*']},
+{n:'Diureza',k:'Zgłębniki i cewniki',s:'sondy',o:'Ilość moczu wydalona w określonym czasie, np. na godzinę.',t:['diurez*']},
+{n:'Krwiomocz',k:'Zgłębniki i cewniki',s:'sondy',o:'Obecność krwi w moczu.',t:['krwiomocz*']},
+{n:'Irygacja',k:'Zgłębniki i cewniki',s:'sondy',o:'Płukanie; tu: ciągłe albo przerywane płukanie pęcherza przez trzeci kanał cewnika.',t:['irygacj*']},
+{n:'CAUTI',k:'Zgłębniki i cewniki',s:'sondy',o:'Zakażenie układu moczowego związane z cewnikiem (catheter-associated urinary tract infection).',t:['=CAUTI']},
+{n:'Urosepsa',k:'Zgłębniki i cewniki',s:'sondy',o:'Sepsa, której źródłem jest zakażenie dróg moczowych.',t:['urosep*']},
+{n:'Woda do iniekcji',k:'Zgłębniki i cewniki',s:'sondy',o:'Jałowa woda (aqua pro iniectione) do wypełniania balonu cewnika i rozpuszczania leków; w odróżnieniu od soli nie krystalizuje.',t:['wod* do iniekcji']},
+{n:'IFU',k:'Skróty',s:'sondy',o:'Instrukcja użycia producenta (instructions for use).',t:['=IFU']},
+{n:'SOP',k:'Skróty',s:'symulacje',o:'Standardowa procedura operacyjna: spisany sposób wykonania czynności obowiązujący w danym miejscu pracy.',t:['=SOP']},
+{n:'Kontrola dystalna',k:'Opatrunki i prawo',s:'symulacje',o:'Ocena tętna, czucia, ruchu i ukrwienia poniżej opatrunku albo unieruchomienia, przed założeniem i po nim.',t:['kontrol* dystaln*','krążeni* obwodow*']},
+{n:'Warstwa nieprzylegająca',k:'Opatrunki i prawo',s:'symulacje',o:'Warstwa opatrunku bezpośrednio na ranie: nie przykleja się do niej i nie uszkadza tkanek przy zmianie.',t:['nieprzylegając*']},
+{n:'Gazometria',k:'Opatrunki i prawo',s:'symulacje',o:'Badanie gazów krwi (O₂, CO₂) i równowagi kwasowo-zasadowej, zwykle z krwi tętniczej.',t:['gazometri*']},
+{n:'Zlecenie lekarza',k:'Opatrunki i prawo',s:'symulacje',o:'Polecenie wykonania czynności wydane przez lekarza; część czynności ratownik może wykonać tylko na jego zlecenie (Dz.U. 2025 poz. 576).',t:['zleceni* lekarza']},
+{n:'Kaletka podbarkowa',k:'Iniekcje i anatomia',s:'iniekcje',o:'Worek z płynem pod wyrostkiem barkowym, który zmniejsza tarcie w barku; zbyt wysokie wkłucie w mięsień naramienny może ją uszkodzić.',t:['kaletk* podbarkow*']},
+{n:'Nerw promieniowy',k:'Iniekcje i anatomia',s:'iniekcje',o:'Nerw biegnący wokół kości ramiennej; zbyt niskie wkłucie w mięsień naramienny może go uszkodzić.',t:['nerw* promieniow*']},
+{n:'Szyjka chirurgiczna',k:'Iniekcje i anatomia',s:'iniekcje',o:'Przewężenie kości ramiennej poniżej guzków; punkt orientacyjny dla wkłucia IO w kość ramienną (1–2 cm powyżej).',t:['szyjk* chirurgiczn*']},
+{n:'Metoda von Hochstettera',k:'Iniekcje i anatomia',s:'iniekcje',o:'Wyznaczanie miejsca w okolicy brzuszno-pośladkowej dłonią: nasada na krętarzu większym, palec wskazujący do kolca biodrowego przedniego górnego, środkowy wzdłuż grzebienia biodrowego.',t:['hochstetter*']},
+{n:'Metoda Dżirby',k:'Iniekcje i anatomia',s:'iniekcje',o:'Wyznaczanie miejsca w mięśniu pośladkowym wielkim liniami: pionową przez środek zewnętrznej połowy pośladka i poziomą od kolca biodrowego przedniego górnego.',t:['dżirb*']},
 {n:'Mięsień mostkowo-obojczykowo-sutkowy',k:'Iniekcje i anatomia',s:'dostepy',o:'M. sternocleidomastoideus: mięsień szyi od mostka i obojczyka do wyrostka sutkowatego. Żyła szyjna zewnętrzna biegnie skośnie po jego powierzchni.',t:['mostkowo-obojczykowo-sutkow*']},
 {n:'Wenflon',k:'Dostępy i płyny',s:'dostepy',o:'Potoczna nazwa kaniuli dożylnej: plastikowego cewnika wprowadzanego do żyły na stalowej igle (mandrynie).',t:['wenflon*']},
 {n:'Mandryn',k:'Dostępy i płyny',s:'dostepy',o:'Stalowa igła prowadząca wewnątrz kaniuli. Po wejściu do żyły wysuwasz go, a w żyle zostaje sam plastikowy cewnik.',t:['mandryn*']},
@@ -2084,7 +2568,7 @@ function findTerms(text){
   return res;
 }
 const UNIT='.lead,.panel,.lt,.steps>li,.site,.pc,.df,.six>li,.trio>div,.vs>div,.case,.mg,.cn,.st,.fl,.entry,.ctrl,.formula,figcaption,.pob-txt,.ecg-info,#cap-info,.q-a';
-const SKIP='h1,h2,h3,h4,th,button,a,label,select,option,svg,summary,input,textarea,output,script,style,.g,.tag,.segs';
+const SKIP='h1,h2,h3,h4,th,button,a,label,select,option,svg,summary,input,textarea,output,script,style,.g,.tag,.segs,.fr b';
 function glossUnit(unit){
   const used=new Set(), v=unit.closest('.view'), vid=v?v.id:'';
   unit.querySelectorAll('.g').forEach(s=>{if(s.parentElement.closest(UNIT)===unit) used.add(+s.dataset.g);});
@@ -2157,7 +2641,7 @@ function paintDone(){
     $$(`.row[href="#${id}"]`).forEach(r=>r.classList.toggle('done',on));
     const b=$(`[data-done="${id}"]`); if(b){b.setAttribute('aria-pressed',String(on));b.textContent=on?'✓ Powtórzone':'Oznacz jako powtórzone';}
   }
-  $('#prog').textContent=`Powtórzone działy: ${n} z 14`;
+  $('#prog').textContent=`Powtórzone działy: ${n} z ${SECS.filter(([i])=>i!=='quiz'&&i!=='slowniczek').length}`;
 }
 
 /* routing on #name */
@@ -2520,18 +3004,51 @@ const QA=[
 ['iniekcje','Jak wyznaczasz miejsce w mięśniu obszernym bocznym uda?','Od krętarza większego do kłykcia bocznego kości udowej; wkłuwasz w środkową 1/3, przednio-bocznie.'],
 ['iniekcje','Uszereguj drogi podania od najwolniejszej do najszybszej: SC, IV, IM, IO.','SC (najwolniej), potem IM, a IO i IV prawie natychmiast; IO porównywalnie z IV. ID działa miejscowo.'],
 ['iniekcje','Gdzie kończy się igła przy IV, a gdzie przy IO?','IV: w świetle żyły. IO: w jamie szpikowej kości.'],
-['iniekcje','Gdzie wkłuwasz IO u dorosłego (EZ-IO)?','Bliższa nasada piszczeli (ok. 3 cm pod rzepką, 2 cm przyśrodkowo od guzowatości), dalsza piszczel (ok. 3 cm nad kostką przyśrodkową), guzek większy kości ramiennej (ręka na brzuchu).'],
+['iniekcje','Gdzie wkłuwasz IO u dorosłego?','Bliższa nasada piszczeli: ok. 2 cm przyśrodkowo od guzowatości i nieco poniżej (pierwszy wybór). Dalsza piszczel: 2–3 cm nad kostką przyśrodkową. Kość ramienna: guzek większy, 1–2 cm nad szyjką chirurgiczną.',1],
 ['iniekcje','Po czym poznajesz, że igła IO jest w jamie szpikowej?','Utrata oporu przy wierceniu, igła stoi stabilnie sama, swobodne przepłukanie bez obrzęku; czasem da się zaaspirować szpik.'],
 ['iniekcje','Dlaczego przez IO podajesz płyny pod ciśnieniem?','Grawitacyjnie płyną przez szpik za wolno; używasz worka ciśnieniowego albo strzykawki.'],
 ['iniekcje','Co robisz po podaniu leku IV w NZK?','Przepłukujesz co najmniej 20 ml płynu i unosisz kończynę (wytyczne ERC).'],
 ['iniekcje','Kiedy według prowadzącego zakładasz IO?','U pacjenta w stanie krytycznym po dwóch nieudanych próbach IV, zamiast tracić czas.'],
 ['iniekcje','Czym grozi wynaczynienie przy IO?','Obrzękiem kończyny i zespołem ciasnoty przedziałów; dlatego obserwujesz miejsce wkłucia.'],
+['iniekcje','Jak wyznaczasz miejsce w mięśniu naramiennym i ile tam podasz?','2–3 palce (3–5 cm) poniżej wyrostka barkowego, w najgrubszej części mięśnia; zwykle jednorazowo do 2 ml.'],
+['iniekcje','Czym grozi za wysokie i za niskie wkłucie w mięsień naramienny?','Za wysoko: uszkodzenie kaletki podbarkowej. Za nisko: uszkodzenie nerwu promieniowego.'],
+['iniekcje','Jak wyznaczasz miejsce metodą Dżirby?','Linia pionowa przez środek zewnętrznej połowy pośladka i pozioma od kolca biodrowego przedniego górnego; wkłucie w punkcie przecięcia. Nie za przyśrodkowo ani za nisko (nerw kulszowy).'],
+['iniekcje','Dlaczego BIG trzeba mocno docisnąć do kończyny?','Przy słabym docisku pistolet podskoczy: wkłucie będzie za płytkie albo igła odbije się od kości.'],
+['krew','Co jest największym zagrożeniem organizacyjnym przy pobraniu krwi?','Pomyłka identyfikacji pacjenta albo probówki; probówki opisujesz przy pacjencie, z dwoma identyfikatorami.'],
+['krew','Kiedy zwalniasz stazę przy pobraniu krwi i dlaczego?','Przed wyjęciem igły. Inaczej żyły są dalej uciśnięte, a tętnica tłoczy krew: krwawienie i krwiak.'],
+['krew','Dlaczego staza może zafałszować wynik potasu?','Zaciśnięta staza może fałszywie podwyższyć potas; przy jego oznaczaniu bywa niezalecana.'],
+['krew','Czym jest hemoliza i czym grozi?','Rozpadem krwinek czerwonych w próbce; zafałszowuje morfologię, elektrolity i inne parametry.'],
+['krew','Czym różni się system zamknięty od otwartego przy pobieraniu krwi?','Zamknięty: probówka próżniowa z membraną, bez kontaktu z krwią (standard). Otwarty: krew kapie do otwartej probówki.'],
+['krew','Kolejność butelek na posiew przy motylku i przy strzykawce?','Motylek: najpierw tlenowa, potem beztlenowa, bo w drenie jest powietrze. Strzykawka: zwykle najpierw beztlenowa.',1],
+['krew','Skąd pobierasz krew włośniczkową i czego unikasz?','Z bocznej części opuszki palca, po osuszeniu skóry; bez silnego wyciskania, które miesza krew z płynem tkankowym.'],
+['krew','Dlaczego glikemia z palca może być niewiarygodna we wstrząsie?','Przy scentralizowanym krążeniu słaba perfuzja palca daje fałszywy wynik.'],
+['sondy','Jak potwierdzasz położenie zgłębnika NG?','pH aspiratu 1–5,5 albo prawidłowo ocenione RTG. Nigdy testem osłuchowym po podaniu powietrza.',1],
+['sondy','Co oznaczają NEX i NEMU?','NEX: nos–ucho–wyrostek mieczykowaty. NEMU: nos–ucho–połowa drogi między wyrostkiem a pępkiem. To tylko orientacyjna długość.'],
+['sondy','Przeciwwskazania do zgłębnika NG?','Podejrzenie złamania podstawy czaszki, ciężki uraz twarzoczaszki, niedrożność albo uszkodzenie przełyku.'],
+['sondy','Kiedy przerywasz zakładanie zgłębnika NG?','Przy kaszlu, duszności, spadku SpO₂, silnym bólu albo oporze.'],
+['sondy','Kiedy napełniasz balon cewnika Foleya?','Po swobodnym wypływie moczu i wsunięciu cewnika dalej, objętością według instrukcji; przy bólu albo oporze przerywasz.'],
+['sondy','Czym wypełniasz balon cewnika i dlaczego nie solą?','Jałową wodą do iniekcji. Sól może wykrystalizować i zatkać kanał balonu; cewnika nie da się wtedy normalnie usunąć.',1],
+['sondy','Typowe rozmiary cewnika moczowego u dorosłych?','Kobieta 12–14 Fr, mężczyzna 14–16 Fr, krwiomocz i płukanie 18–22 Fr.'],
+['sondy','Czym różnią się Foley 3-drożny, Tiemann i Nelaton?','3-drożny ma kanał do płukania (krwiomocz); Tiemann ma zagiętą końcówkę (przerost prostaty); Nelaton jest bez balonu, do jednorazowego opróżnienia.'],
+['sondy','Gdzie wisi worek na mocz?','Poniżej poziomu pęcherza, nad podłogą, bez zagięcia drenu; układ pozostaje zamknięty.'],
+['sondy','Kiedy nie cewnikujesz po urazie miednicy?','Gdy jest krew w ujściu cewki moczowej: podejrzenie urazu cewki; eskalujesz.'],
+['sondy','Kiedy najlepiej pobrać mocz do badania od pacjenta z cewnikiem?','Od razu po założeniu cewnika, bo mocz jest jałowy; później nie z worka.'],
+['symulacje','POChP, SpO₂ 86%: jaki cel saturacji i jaki błąd krytyczny?','Zwykle 88–92% do czasu gazometrii. Błąd krytyczny: tlen bez ograniczeń, bez monitorowania i bez oceny ryzyka hiperkapnii.'],
+['symulacje','Pacjent blednie i ma mdłości przy pobraniu krwi: co robisz?','Przerywasz, zabezpieczasz ostrze, układasz bezpiecznie i oceniasz ABCDE. Błąd krytyczny to zostawić igłę albo niezabezpieczonego pacjenta.'],
+['symulacje','Jest flashback, ale płukanie boli i narasta obrzęk: co robisz?','Zatrzymujesz podawanie, podejrzewasz wynaczynienie, zakładasz inny dostęp, dokumentujesz i obserwujesz tkanki.'],
+['symulacje','Co sprawdzasz przed założeniem opatrunku i po nim?','Tętno obwodowe, czucie, ruch i ukrwienie poniżej opatrunku.'],
+['symulacje','Jakie są warstwy opatrunku od rany na zewnątrz?','Warstwa nieprzylegająca, opatrunek chłonny, bandaż albo mocowanie.'],
+['symulacje','Czy ratownik może sam założyć zgłębnik NG albo cewnik moczowy?','Nie: według Dz.U. 2025 poz. 576 i wykazu MZ tylko na zlecenie i pod nadzorem lekarza.'],
 ['dostepy','Kolory wenflonów od 14G do 26G?','14G pomarańczowy, 16G szary, 18G zielony, 20G różowy, 22G niebieski, 24G żółty, 26G fioletowy. Im większe G, tym cieńsza kaniula.'],
 ['dostepy','Kolejność wyboru dostępu naczyniowego?','Żyła obwodowa (IV); gdy zawodzi, a stan zagraża życiu: dostęp doszpikowy (IO) albo żyła szyjna zewnętrzna (EJV), nadal dostęp obwodowy.'],
 ['dostepy','Przeciwwskazania do dostępu doszpikowego?','Złamanie kości docelowej, zakażenie miejsca, IO w tej kości w ostatnich 48 h, proteza lub duża operacja.'],
 ['dostepy','Jak sprawdzasz drożność wenflonu?','Powoli podajesz ok. 10 ml NaCl i obserwujesz ból, obrzęk, zaczerwienienie; przy niepokoju przerywasz.'],
 ['dostepy','Którego leku według prowadzącego nie podaje się doszpikowo?','Wodorowęglanu sodu: wysoka osmolarność, silnie zasadowy.'],
 ['dostepy','Co robisz, gdy pojawi się flashback?','Jednocześnie wysuwasz mandryn i wsuwasz kaniulę; igły nie przepychasz z powrotem przez cewnik.'],
+['dostepy','Gdzie może trafić mandryn po wyjęciu z kaniuli?','Tylko do kaniuli albo do pojemnika na ostre odpady. Nie odkładasz go i nie zakładasz na niego osłonki.',1],
+['dostepy','Do czego służy górny port wenflonu?','Do pierwszego podania lub przepłukania zaraz po założeniu, kiedy jest na pewno jałowy. Później podajesz przez tylne wejście z nowym koreczkiem.'],
+['dostepy','Gdzie uciskasz, żeby zatamować wypływ krwi z kaniuli po wyjęciu mandrynu?','Żyłę powyżej końca kaniuli, po zwolnieniu stazy; ucisk nad samą kaniulą nic nie da.'],
+['dostepy','Co robisz, gdy dotkniesz miejsca wkłucia po dezynfekcji?','Nie kłujesz w nie: odkażasz od nowa albo wybierasz nowe miejsce.'],
 ['aseptyka','Czym różni się aseptyka od antyseptyki?','Aseptyka to organizacja pracy, by nie wprowadzić drobnoustrojów do obszaru jałowego. Antyseptyka to preparat przeciwdrobnoustrojowy stosowany na żywe tkanki.',1],
 ['aseptyka','Wymień 5 momentów higieny rąk WHO.','Przed kontaktem z pacjentem; przed procedurą aseptyczną; po ekspozycji na płyny ustrojowe; po kontakcie z pacjentem; po kontakcie z otoczeniem pacjenta.',1],
 ['aseptyka','Jak długo myjesz ręce wodą z mydłem, a jak długo dezynfekujesz?','Mycie 40–60 s (ręce widocznie brudne), dezynfekcja preparatem alkoholowym 20–30 s.',1],
@@ -2543,14 +3060,15 @@ const QA=[
 ['zasady','Czy wiedza o intubacji uprawnia cię do intubacji pacjenta bez NZK?','Nie: wiedza nie oznacza uprawnienia.']
 ];
 /* which class (zajęcia) each section and flashcard comes from */
-const SZ={zasady:'1',aseptyka:'1',sample:'1',abcde:'1',normy:'1',gcs:'1 2',ekg:'1 2',kapno:'2',pozycje:'2',tlen:'2',bvm:'2',leki:'2',iniekcje:'2',dostepy:'2'};
-const QZ2=['Czym różni się V4','Pijany, bez urazu','Czym różni się elektroda','Co oznaczają załamek','Przesuw 25','Co oznacza cecha','Między załamkami R','Czym jest odstęp PQ','Dlaczego RL'];
-const zOf=q=>SZ[q[0]]==='1 2'?(QZ2.some(p=>q[1].startsWith(p))?'2':'1'):SZ[q[0]];
-const nZ1=QA.filter(q=>zOf(q)==='1').length, nZ2=QA.filter(q=>zOf(q)==='2').length;
+const SZ={zasady:'1',aseptyka:'1',sample:'1',abcde:'1',normy:'1',gcs:'1 2',ekg:'1 2',kapno:'2',pozycje:'2',tlen:'2',bvm:'2',leki:'2',iniekcje:'2 3',dostepy:'2 3',krew:'3',sondy:'3',symulacje:'3'};
+const QZ={'Czym różni się V4':'2','Pijany, bez urazu':'2','Czym różni się elektroda':'2','Co oznaczają załamek':'2','Przesuw 25':'2','Co oznacza cecha':'2','Między załamkami R':'2','Czym jest odstęp PQ':'2','Dlaczego RL':'2',
+  'Jak wyznaczasz miejsce w mięśniu naramiennym':'3','Czym grozi za wysokie':'3','Jak wyznaczasz miejsce metodą Dżirby':'3','Dlaczego BIG':'3','Gdzie wkłuwasz IO u dorosłego':'3','Gdzie może trafić mandryn':'3','Do czego służy górny port':'3','Gdzie uciskasz, żeby zatamować':'3','Co robisz, gdy dotkniesz':'3'};
+const zOf=q=>{const s=SZ[q[0]]; if(!s||!s.includes(' ')) return s; const h=Object.entries(QZ).find(([p])=>q[1].startsWith(p)); return h?h[1]:s.split(' ')[0];};
+const nZ1=QA.filter(q=>zOf(q)==='1').length, nZ2=QA.filter(q=>zOf(q)==='2').length, nZ3=QA.filter(q=>zOf(q)==='3').length;
 const qf=$('#q-filter'), qa=$('#q-a'), qShow=$('#q-show'), qYes=$('#q-yes'), qNo=$('#q-no');
 const nMust=QA.filter(q=>q[3]).length;
 const nGl=GL.filter(g=>g.t.length).length;
-qf.innerHTML=`<option value="must">Pewniaki (${nMust})</option><option value="all">Wszystkie działy (${QA.length})</option><option value="z1">Zajęcia 1 · 14.11 (${nZ1})</option><option value="z2">Zajęcia 2 · 15.11 (${nZ2})</option><option value="gloss">Pojęcia ze słowniczka (${nGl})</option>`+SECS.filter(s=>s[0]!=='quiz'&&s[0]!=='slowniczek').map(([id,n])=>`<option value="${id}">${n} (${QA.filter(q=>q[0]===id).length})</option>`).join('');
+qf.innerHTML=`<option value="must">Pewniaki (${nMust})</option><option value="all">Wszystkie działy (${QA.length})</option><option value="z1">Zajęcia 1 · 14.11 (${nZ1})</option><option value="z2">Zajęcia 2 · 15.11 (${nZ2})</option><option value="z3">Zajęcia 3 · 5.12 (${nZ3})</option><option value="gloss">Pojęcia ze słowniczka (${nGl})</option>`+SECS.filter(s=>s[0]!=='quiz'&&s[0]!=='slowniczek').map(([id,n])=>`<option value="${id}">${n} (${QA.filter(q=>q[0]===id).length})</option>`).join('');
 let deck=[], known=0, total=0;
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function showCard(){
@@ -2569,7 +3087,7 @@ function showCard(){
 }
 function setDeck(f){
   qf.value=f;
-  deck=shuffle(f==='gloss'?GL.filter(g=>g.t.length).map(g=>[g.s,`Co oznacza: ${g.n}?`,g.o]):QA.filter(q=>f==='all'||(f==='must'?q[3]:f==='z1'?zOf(q)==='1':f==='z2'?zOf(q)==='2':q[0]===f)));
+  deck=shuffle(f==='gloss'?GL.filter(g=>g.t.length).map(g=>[g.s,`Co oznacza: ${g.n}?`,g.o]):QA.filter(q=>f==='all'||(f==='must'?q[3]:f==='z1'?zOf(q)==='1':f==='z2'?zOf(q)==='2':f==='z3'?zOf(q)==='3':q[0]===f)));
   total=deck.length;known=0;showCard();
 }
 qShow.addEventListener('click',()=>{qa.hidden=false;qShow.hidden=true;qYes.hidden=false;qNo.hidden=false;qYes.focus();});
@@ -2610,23 +3128,23 @@ $('#sl-f').addEventListener('click',e=>{const b=e.target.closest('button'); if(!
 $('#sl-q').addEventListener('input',e=>{slQ=e.target.value; slRender();});
 
 /* class labels: section kicker, panel tags in sections taught on both days, home layout switch */
-const ZL={'1':'Zajęcia 1 · sobota 14.11','2':'Zajęcia 2 · niedziela 15.11','1 2':'Zajęcia 1 i 2'}, ZC={'1':'a','2':'b','1 2':'ab'};
+const ZL={'1':'Zajęcia 1 · sobota 14.11','2':'Zajęcia 2 · niedziela 15.11','3':'Zajęcia 3 · sobota 5.12','1 2':'Zajęcia 1 i 2','2 3':'Zajęcia 2 i 3'}, ZC={'1':'a','2':'b','3':'c','1 2':'ab','2 3':'ab'};
 for(const v of views){const w=v.querySelector('.vhead .wrap'), z=SZ[v.id]; const h=w&&w.querySelector('h1,h2'); if(h&&z) h.insertAdjacentHTML('beforebegin',`<span class="kick">${ZL[z]}</span>`);}
-const ZP={gcs:[['Policz GCS','1'],['AVPU','1'],['Najczęstszy błąd','2'],['GCS zawsze','1 2'],['Przypadki','2']],
+const ZP={iniekcje:[['IO: podanie doszpikowe','2 3']],dostepy:[['Ćwiczenia z wkłuć','3']],gcs:[['Policz GCS','1'],['AVPU','1'],['Najczęstszy błąd','2'],['GCS zawsze','1 2'],['Przypadki','2']],
   ekg:[['Zapis EKG','2'],['Depolaryzacja','2'],['Elektroda to nie','2'],['Co widać','2'],['Rozmieszczenie elektrod','1'],['Elektrody kończynowe','1 2'],['Tętno z zapisu','2'],['Rejestracja w praktyce','1 2']]};
 for(const [sid,list] of Object.entries(ZP)) for(const p of $$(`#${sid} .panel`)){
   const h=p.querySelector('h3'); if(!h) continue;
   const m=list.find(([k])=>h.textContent.trim().startsWith(k));
-  if(m){p.dataset.z=m[1]; h.insertAdjacentHTML('beforebegin',`<span class="zp ${ZC[m[1]]}">${m[1]==='1 2'?'Zajęcia 1 i 2':'Zajęcia '+m[1]}</span>`);}
+  if(m){p.dataset.z=m[1]; h.insertAdjacentHTML('beforebegin',`<span class="zp ${ZC[m[1]]}">${m[1].includes(' ')?'Zajęcia '+m[1].replace(' ',' i '):'Zajęcia '+m[1]}</span>`);}
 }
-$('#zq1').textContent=`Fiszki z zajęć 1 (${nZ1}) →`; $('#zq2').textContent=`Fiszki z zajęć 2 (${nZ2}) →`;
+$('#zq1').textContent=`Fiszki z zajęć 1 (${nZ1}) →`; $('#zq2').textContent=`Fiszki z zajęć 2 (${nZ2}) →`; $('#zq3').textContent=`Fiszki z zajęć 3 (${nZ3}) →`;
 const GV=$$('[data-gv]');
 function setGV(m){GV.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gv===m))); $('#zgrid').hidden=m!=='zaj'; $('#ggrid').hidden=m==='zaj'; try{localStorage.setItem('pr-gv',m);}catch(e){}}
 let gv='zaj'; try{gv=localStorage.getItem('pr-gv')==='tem'?'tem':'zaj';}catch(e){}
 GV.forEach(b=>b.addEventListener('click',()=>setGV(b.dataset.gv))); setGV(gv);
 
 /* section badges */
-const BADGE={sample:'i-sample',gcs:'i-gcs',abcde:'i-abcde',ekg:'i-ekg',kapno:'i-kapno',normy:'i-normy',tlen:'i-tlen',bvm:'i-bvm',leki:'i-leki',iniekcje:'i-iniekcje',dostepy:'i-dostepy',pozycje:'i-pozycje',aseptyka:'i-aseptyka',zasady:'i-zasady',slowniczek:'i-slow',quiz:'i-quiz'};
+const BADGE={sample:'i-sample',gcs:'i-gcs',abcde:'i-abcde',ekg:'i-ekg',kapno:'i-kapno',normy:'i-normy',tlen:'i-tlen',bvm:'i-bvm',leki:'i-leki',iniekcje:'i-iniekcje',dostepy:'i-dostepy',krew:'i-krew',sondy:'i-sondy',symulacje:'i-sym',pozycje:'i-pozycje',aseptyka:'i-aseptyka',zasady:'i-zasady',slowniczek:'i-slow',quiz:'i-quiz'};
 for(const v of views){const w=v.querySelector('.vhead .wrap'); if(w&&BADGE[v.id]) w.insertAdjacentHTML('afterbegin',`<span class="badge" aria-hidden="true"><svg><use href="#${BADGE[v.id]}"/></svg></span>`);}
 
 /* underline glossary terms in every section */
