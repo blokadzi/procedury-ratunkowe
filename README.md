@@ -1,7 +1,7 @@
 # PCM — powtórka z procedur ratunkowych
 
 Aplikacja do powtórki przed kolokwium z procedur ratunkowych (zajęcia 14 i 15 listopada 2026), w 14 działach:
-SAMPLE, AVPU i GCS (z kalkulatorem), ABCDE, EKG (krzywa z zaznaczanymi załamkami, depolaryzacja i repolaryzacja krok po kroku, rozmieszczenie elektrod), kapnografia, parametry życiowe, tlenoterapia (z kalkulatorem butli), wentylacja BVM, leki i dawki (kalkulatory bolusa i pompy), iniekcje, dostępy naczyniowe, pozycje, aseptyka oraz zasady pracy i zaliczenia.
+SAMPLE, AVPU i GCS (z kalkulatorem), ABCDE, EKG (krzywa z zaznaczanymi załamkami, depolaryzacja i repolaryzacja krok po kroku, rozmieszczenie elektrod), kapnografia, parametry życiowe, tlenoterapia (z kalkulatorem butli), wentylacja BVM, leki i dawki (kalkulatory bolusa i pompy), iniekcje (ID, SC, IM, IV, IO), dostępy naczyniowe, pozycje, aseptyka oraz zasady pracy i zaliczenia.
 
 Działy można przeglądać według tematu albo według zajęć: Zajęcia 1 (sobota 14.11) i Zajęcia 2 (niedziela 15.11). W działach omawianych na obu zajęciach (GCS, EKG) każdy panel ma oznaczenie, z których zajęć pochodzi, a fiszki da się przerabiać osobno dla każdych zajęć.
 
